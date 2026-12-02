@@ -1,0 +1,9 @@
+# Downloaded course materials (large; re-download from the links in each README)
+*.pdf
+*.xlsx
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
