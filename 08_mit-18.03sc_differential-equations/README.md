@@ -11,6 +11,8 @@
 
 ## What is in this folder
 
+> **Links:** every file link below goes to the original online copy (MIT OCW or the course site). The file names are the ones used in the local download, which is not stored in this repo.
+
 OCW Scholar notes, `S<session>_<part>`. Read the parts in numeric order (00 = intro, then text, then applications).
 
 ### `lecture_notes/` (213 files)
@@ -18,228 +20,228 @@ OCW Scholar notes, `S<session>_<part>`. Read the parts in numeric order (00 = in
 
 **Unit I: First Order Differential Equations**
 
-- [S00_00_conventions-and-preliminary-material__intro.pdf](lecture_notes/S00_00_conventions-and-preliminary-material__intro.pdf): Conventions and Preliminary Material
-- [S00_01_conventions-and-preliminary-material__text.pdf](lecture_notes/S00_01_conventions-and-preliminary-material__text.pdf): Conventions and Preliminary Material
-- [S00_02_conventions-and-preliminary-material__text.pdf](lecture_notes/S00_02_conventions-and-preliminary-material__text.pdf): Conventions and Preliminary Material
-- [S00_03_conventions-and-preliminary-material__text.pdf](lecture_notes/S00_03_conventions-and-preliminary-material__text.pdf): Conventions and Preliminary Material
-- [S00_04_conventions-and-preliminary-material__text.pdf](lecture_notes/S00_04_conventions-and-preliminary-material__text.pdf): Conventions and Preliminary Material
-- [S01_00_basic-des-and-separable-equations__intro.pdf](lecture_notes/S01_00_basic-des-and-separable-equations__intro.pdf): Basic DE's and Separable Equations
-- [S01_01_basic-des-and-separable-equations__text.pdf](lecture_notes/S01_01_basic-des-and-separable-equations__text.pdf): Basic DE's and Separable Equations
-- [S01_02_basic-des-and-separable-equations__text.pdf](lecture_notes/S01_02_basic-des-and-separable-equations__text.pdf): Basic DE's and Separable Equations
-- [S01_06_basic-des-and-separable-equations__text.pdf](lecture_notes/S01_06_basic-des-and-separable-equations__text.pdf): Basic DE's and Separable Equations
-- [S02_00_geometric-methods__intro.pdf](lecture_notes/S02_00_geometric-methods__intro.pdf): Geometric Methods | [video](https://www.youtube.com/watch?v=XDhJ8lVGbl8)
-- [S02_01_geometric-methods__text.pdf](lecture_notes/S02_01_geometric-methods__text.pdf): Geometric Methods
-- [S02_03_geometric-methods__text.pdf](lecture_notes/S02_03_geometric-methods__text.pdf): Geometric Methods
-- [S02_04_geometric-methods__appl.pdf](lecture_notes/S02_04_geometric-methods__appl.pdf): Geometric Methods
-- [S02_05_geometric-methods__text.pdf](lecture_notes/S02_05_geometric-methods__text.pdf): Geometric Methods
-- [S03_00_numerical-methods__intro.pdf](lecture_notes/S03_00_numerical-methods__intro.pdf): Numerical Methods | [video](https://www.youtube.com/watch?v=LbKKzMag5Rc)
-- [S03_01_numerical-methods__text.pdf](lecture_notes/S03_01_numerical-methods__text.pdf): Numerical Methods
-- [S03_03_numerical-methods__appl.pdf](lecture_notes/S03_03_numerical-methods__appl.pdf): Numerical Methods
-- [S03_04_numerical-methods__text.pdf](lecture_notes/S03_04_numerical-methods__text.pdf): Numerical Methods
-- [S03_05_numerical-methods__text.pdf](lecture_notes/S03_05_numerical-methods__text.pdf): Numerical Methods
-- [S04_00_first-order-linear-odes__intro.pdf](lecture_notes/S04_00_first-order-linear-odes__intro.pdf): First Order Linear ODE's | [video](https://www.youtube.com/watch?v=tVzaX9u6YAE)
-- [S04_01_first-order-linear-odes__text.pdf](lecture_notes/S04_01_first-order-linear-odes__text.pdf): First Order Linear ODE's
-- [S04_04_first-order-linear-odes__text.pdf](lecture_notes/S04_04_first-order-linear-odes__text.pdf): First Order Linear ODE's
-- [S04_05_first-order-linear-odes__text.pdf](lecture_notes/S04_05_first-order-linear-odes__text.pdf): First Order Linear ODE's
-- [S05_00_solution-by-integrating-factors__intro.pdf](lecture_notes/S05_00_solution-by-integrating-factors__intro.pdf): Solution by Integrating Factors | [video](https://www.youtube.com/watch?v=tVzaX9u6YAE)
-- [S05_01_solution-by-integrating-factors__text.pdf](lecture_notes/S05_01_solution-by-integrating-factors__text.pdf): Solution by Integrating Factors
-- [S05_02_solution-by-integrating-factors__atext.pdf](lecture_notes/S05_02_solution-by-integrating-factors__atext.pdf): Solution by Integrating Factors
-- [S05_05_solution-by-integrating-factors__superposition-and-the-integrating-factor.pdf](lecture_notes/S05_05_solution-by-integrating-factors__superposition-and-the-integrating-factor.pdf): Solution by Integrating Factors: 18.03SCF11 text: Superposition and the Integrating Factors Solution
-- [S06_00_complex-arithmetic-and-exponentials__intro.pdf](lecture_notes/S06_00_complex-arithmetic-and-exponentials__intro.pdf): Complex Arithmetic and Exponentials | [video](https://www.youtube.com/watch?v=EQJBp6Ym-6A)
-- [S06_01_complex-arithmetic-and-exponentials__text.pdf](lecture_notes/S06_01_complex-arithmetic-and-exponentials__text.pdf): Complex Arithmetic and Exponentials
-- [S06_02_complex-arithmetic-and-exponentials__text.pdf](lecture_notes/S06_02_complex-arithmetic-and-exponentials__text.pdf): Complex Arithmetic and Exponentials
-- [S06_05_complex-arithmetic-and-exponentials__text.pdf](lecture_notes/S06_05_complex-arithmetic-and-exponentials__text.pdf): Complex Arithmetic and Exponentials
-- [S06_07_complex-arithmetic-and-exponentials__bappl.pdf](lecture_notes/S06_07_complex-arithmetic-and-exponentials__bappl.pdf): Complex Arithmetic and Exponentials
-- [S06_07_complex-arithmetic-and-exponentials__text.pdf](lecture_notes/S06_07_complex-arithmetic-and-exponentials__text.pdf): Complex Arithmetic and Exponentials
-- [S06_09_complex-arithmetic-and-exponentials__text.pdf](lecture_notes/S06_09_complex-arithmetic-and-exponentials__text.pdf): Complex Arithmetic and Exponentials
-- [S07_00_sinusoidal-functions__intro.pdf](lecture_notes/S07_00_sinusoidal-functions__intro.pdf): Sinusoidal Functions | [video](https://www.youtube.com/watch?v=MdzfsfBNJIw)
-- [S07_01_sinusoidal-functions__text.pdf](lecture_notes/S07_01_sinusoidal-functions__text.pdf): Sinusoidal Functions
-- [S07_03_sinusoidal-functions__applet-exploration-trigonometric-identit.pdf](lecture_notes/S07_03_sinusoidal-functions__applet-exploration-trigonometric-identit.pdf): Sinusoidal Functions: 18.03SCF11 applet: Applet Exploration: Trigonometric Identity
-- [S07_03_sinusoidal-functions__text.pdf](lecture_notes/S07_03_sinusoidal-functions__text.pdf): Sinusoidal Functions
-- [S08_00_first-order-constant-coefficient-linear__intro.pdf](lecture_notes/S08_00_first-order-constant-coefficient-linear__intro.pdf): First Order Constant Coefficient Linear ODE's | videos: [1](https://www.youtube.com/watch?v=tVzaX9u6YAE), [2](https://www.youtube.com/watch?v=MdzfsfBNJIw), [3](https://www.youtube.com/watch?v=SioXozu-Loo)
-- [S08_01_first-order-constant-coefficient-linear__text.pdf](lecture_notes/S08_01_first-order-constant-coefficient-linear__text.pdf): First Order Constant Coefficient Linear ODE's
-- [S08_02_first-order-constant-coefficient-linear__text.pdf](lecture_notes/S08_02_first-order-constant-coefficient-linear__text.pdf): First Order Constant Coefficient Linear ODE's
-- [S08_03_first-order-constant-coefficient-linear__text.pdf](lecture_notes/S08_03_first-order-constant-coefficient-linear__text.pdf): First Order Constant Coefficient Linear ODE's
-- [S09_00_exponential-input-gain-and-phase-lag__intro.pdf](lecture_notes/S09_00_exponential-input-gain-and-phase-lag__intro.pdf): Exponential Input; Gain and Phase Lag
-- [S09_01_exponential-input-gain-and-phase-lag__text.pdf](lecture_notes/S09_01_exponential-input-gain-and-phase-lag__text.pdf): Exponential Input; Gain and Phase Lag
-- [S09_02_exponential-input-gain-and-phase-lag__text.pdf](lecture_notes/S09_02_exponential-input-gain-and-phase-lag__text.pdf): Exponential Input; Gain and Phase Lag
-- [S09_03_exponential-input-gain-and-phase-lag__text.pdf](lecture_notes/S09_03_exponential-input-gain-and-phase-lag__text.pdf): Exponential Input; Gain and Phase Lag
-- [S10_00_first-order-autonomous-differential-equa__intro.pdf](lecture_notes/S10_00_first-order-autonomous-differential-equa__intro.pdf): First Order Autonomous Differential Equations | [video](https://www.youtube.com/watch?v=te6Mplq3DCU)
-- [S10_01_first-order-autonomous-differential-equa__text.pdf](lecture_notes/S10_01_first-order-autonomous-differential-equa__text.pdf): First Order Autonomous Differential Equations
-- [S10_02_first-order-autonomous-differential-equa__text.pdf](lecture_notes/S10_02_first-order-autonomous-differential-equa__text.pdf): First Order Autonomous Differential Equations
-- [S10_03_first-order-autonomous-differential-equa__appl.pdf](lecture_notes/S10_03_first-order-autonomous-differential-equa__appl.pdf): First Order Autonomous Differential Equations
-- [S11_00_linear-vs-nonlinear__intro.pdf](lecture_notes/S11_00_linear-vs-nonlinear__intro.pdf): Linear vs. Nonlinear
-- [S11_01_linear-vs-nonlinear__text.pdf](lecture_notes/S11_01_linear-vs-nonlinear__text.pdf): Linear vs. Nonlinear
+- [S00_00_conventions-and-preliminary-material__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/927bfc89f2858d959a6d569b41174f88_MIT18_03SCF11_s0_0intro.pdf): Conventions and Preliminary Material
+- [S00_01_conventions-and-preliminary-material__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0814d888e521db887f25f1d34f83bb4a_MIT18_03SCF11_s0_1text.pdf): Conventions and Preliminary Material
+- [S00_02_conventions-and-preliminary-material__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9bcb99345bfa0af9240a8ef1cf2d5ad1_MIT18_03SCF11_s0_2text.pdf): Conventions and Preliminary Material
+- [S00_03_conventions-and-preliminary-material__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/66850a89d481666133ca5a0db20076c5_MIT18_03SCF11_s0_3text.pdf): Conventions and Preliminary Material
+- [S00_04_conventions-and-preliminary-material__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/5d563a4b017625de32789ce4c1e166fd_MIT18_03SCF11_s0_4text.pdf): Conventions and Preliminary Material
+- [S01_00_basic-des-and-separable-equations__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ba41321f7b59239ccf5289fdf6521348_MIT18_03SCF11_s1_0intro.pdf): Basic DE's and Separable Equations
+- [S01_01_basic-des-and-separable-equations__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/1e7391f6e64ff61bd029655beade970c_MIT18_03SCF11_s1_1text.pdf): Basic DE's and Separable Equations
+- [S01_02_basic-des-and-separable-equations__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/7a374b4cd00ee3c75f49a85f451d776a_MIT18_03SCF11_s1_2text.pdf): Basic DE's and Separable Equations
+- [S01_06_basic-des-and-separable-equations__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/1ce2cf783d5f1d15ee411ec2e5f928ec_MIT18_03SCF11_s1_6text.pdf): Basic DE's and Separable Equations
+- [S02_00_geometric-methods__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/b3a3be7a6cabff55853ac80244c99b02_MIT18_03SCF11_s2_0intro.pdf): Geometric Methods | [video](https://www.youtube.com/watch?v=XDhJ8lVGbl8)
+- [S02_01_geometric-methods__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0eccec5385a788c4359bde0ded7b4227_MIT18_03SCF11_s2_1text.pdf): Geometric Methods
+- [S02_03_geometric-methods__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/d67e32aae7f8ff49031552dacdc15a42_MIT18_03SCF11_s2_3text.pdf): Geometric Methods
+- [S02_04_geometric-methods__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/26ccf8fa2f106ab2c32d0f91c122cf62_MIT18_03SCF11_s2_4appl.pdf): Geometric Methods
+- [S02_05_geometric-methods__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/973f236bd6c6f3ab45ef8d9df099178c_MIT18_03SCF11_s2_5text.pdf): Geometric Methods
+- [S03_00_numerical-methods__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/43625685f97bff48be1817f1ccd48f87_MIT18_03SCF11_s3_0intro.pdf): Numerical Methods | [video](https://www.youtube.com/watch?v=LbKKzMag5Rc)
+- [S03_01_numerical-methods__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/28e86f0df95d073b990667eb2aae49bc_MIT18_03SCF11_s3_1text.pdf): Numerical Methods
+- [S03_03_numerical-methods__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/395eca75a20bf4553a54ddfece6b1a88_MIT18_03SCF11_s3_3appl.pdf): Numerical Methods
+- [S03_04_numerical-methods__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e209a4d3b5feefdde7d65793f0bfbd72_MIT18_03SCF11_s3_4text.pdf): Numerical Methods
+- [S03_05_numerical-methods__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/b02857236e4c1de27628ed69e2d23dbb_MIT18_03SCF11_s3_5text.pdf): Numerical Methods
+- [S04_00_first-order-linear-odes__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e110d0cd09a99a105a8be84933819649_MIT18_03SCF11_s4_0intro.pdf): First Order Linear ODE's | [video](https://www.youtube.com/watch?v=tVzaX9u6YAE)
+- [S04_01_first-order-linear-odes__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/acc65618b35025a2e9db939ec35b1de5_MIT18_03SCF11_s4_1text.pdf): First Order Linear ODE's
+- [S04_04_first-order-linear-odes__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/1096f3ea18dbd2458015154f03df2796_MIT18_03SCF11_s4_4text.pdf): First Order Linear ODE's
+- [S04_05_first-order-linear-odes__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ac7afe1bf9429f8f9ee84592b79aa692_MIT18_03SCF11_s4_5text.pdf): First Order Linear ODE's
+- [S05_00_solution-by-integrating-factors__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8226803c70ed74ad13e2189b99b1344b_MIT18_03SCF11_s5_0intro.pdf): Solution by Integrating Factors | [video](https://www.youtube.com/watch?v=tVzaX9u6YAE)
+- [S05_01_solution-by-integrating-factors__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/539a2280949de0de6ec2d420067af6b2_MIT18_03SCF11_s5_1text.pdf): Solution by Integrating Factors
+- [S05_02_solution-by-integrating-factors__atext.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8ff13f1e20a24ab56bcd652c57cae3b8_MIT18_03SCF11_s5_2atext.pdf): Solution by Integrating Factors
+- [S05_05_solution-by-integrating-factors__superposition-and-the-integrating-factor.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/da594c6c5f925ef848415d049a01f805_MIT18_03SCF11_s5_5text.pdf): Solution by Integrating Factors: 18.03SCF11 text: Superposition and the Integrating Factors Solution
+- [S06_00_complex-arithmetic-and-exponentials__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/5948c8a222b8c7be1de03307853b5d6f_MIT18_03SCF11_s6_0intro.pdf): Complex Arithmetic and Exponentials | [video](https://www.youtube.com/watch?v=EQJBp6Ym-6A)
+- [S06_01_complex-arithmetic-and-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/7f655e36dcda82d958d83e1915556f0f_MIT18_03SCF11_s6_1text.pdf): Complex Arithmetic and Exponentials
+- [S06_02_complex-arithmetic-and-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/fe20fbfbc3c345525a61c4d0078664bb_MIT18_03SCF11_s6_2text.pdf): Complex Arithmetic and Exponentials
+- [S06_05_complex-arithmetic-and-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/6ae2bc2f86967cd3cf686b0b2e782544_MIT18_03SCF11_s6_5text.pdf): Complex Arithmetic and Exponentials
+- [S06_07_complex-arithmetic-and-exponentials__bappl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/389f7705130be27a47656a112888fa84_MIT18_03SCF11_s6_7bappl.pdf): Complex Arithmetic and Exponentials
+- [S06_07_complex-arithmetic-and-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8f82d29d36ea8813cf48871cc5f17148_MIT18_03SCF11_s6_7text.pdf): Complex Arithmetic and Exponentials
+- [S06_09_complex-arithmetic-and-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/76e264f8245dae2a02ce54ecb3e135af_MIT18_03SCF11_s6_9text.pdf): Complex Arithmetic and Exponentials
+- [S07_00_sinusoidal-functions__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/fdaf87a842126e2bd9075a6bf1d89d33_MIT18_03SCF11_s7_0intro.pdf): Sinusoidal Functions | [video](https://www.youtube.com/watch?v=MdzfsfBNJIw)
+- [S07_01_sinusoidal-functions__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/6aa608816eca943e2bd9cff517d88362_MIT18_03SCF11_s7_1text.pdf): Sinusoidal Functions
+- [S07_03_sinusoidal-functions__applet-exploration-trigonometric-identit.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0748b0422dfadf10b59cbbff33d90530_MIT18_03SCF11_s7_3bappl.pdf): Sinusoidal Functions: 18.03SCF11 applet: Applet Exploration: Trigonometric Identity
+- [S07_03_sinusoidal-functions__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f1eea132fd6ff72a8baa1977baf61ee4_MIT18_03SCF11_s7_3text.pdf): Sinusoidal Functions
+- [S08_00_first-order-constant-coefficient-linear__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/71c1768e101c70b76797281d00931d6d_MIT18_03SCF11_s8_0intro.pdf): First Order Constant Coefficient Linear ODE's | videos: [1](https://www.youtube.com/watch?v=tVzaX9u6YAE), [2](https://www.youtube.com/watch?v=MdzfsfBNJIw), [3](https://www.youtube.com/watch?v=SioXozu-Loo)
+- [S08_01_first-order-constant-coefficient-linear__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/7a308bc718d301e3519d4c405b574afe_MIT18_03SCF11_s8_1text.pdf): First Order Constant Coefficient Linear ODE's
+- [S08_02_first-order-constant-coefficient-linear__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/405eab6315cacca040f25ed7293af29f_MIT18_03SCF11_s8_2text.pdf): First Order Constant Coefficient Linear ODE's
+- [S08_03_first-order-constant-coefficient-linear__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9c1fa19e2cb45c1471de1f71aac823d7_MIT18_03SCF11_s8_3text.pdf): First Order Constant Coefficient Linear ODE's
+- [S09_00_exponential-input-gain-and-phase-lag__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/c7946116fea82c1e653a529260b6e3bb_MIT18_03SCF11_s9_0intro.pdf): Exponential Input; Gain and Phase Lag
+- [S09_01_exponential-input-gain-and-phase-lag__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f53b0774d29ae27ae2092e3c97a573fe_MIT18_03SCF11_s9_1text.pdf): Exponential Input; Gain and Phase Lag
+- [S09_02_exponential-input-gain-and-phase-lag__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/252a538daffe147f050d5e49424f4429_MIT18_03SCF11_s9_2text.pdf): Exponential Input; Gain and Phase Lag
+- [S09_03_exponential-input-gain-and-phase-lag__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f0d00f9721a0dad52853e4761219f197_MIT18_03SCF11_s9_3text.pdf): Exponential Input; Gain and Phase Lag
+- [S10_00_first-order-autonomous-differential-equa__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/86e5f5c742b5fbfe478a1d2d5df13be5_MIT18_03SCF11_s10_0intro.pdf): First Order Autonomous Differential Equations | [video](https://www.youtube.com/watch?v=te6Mplq3DCU)
+- [S10_01_first-order-autonomous-differential-equa__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9893a2556a1d21717cd31bbf6b29fe9a_MIT18_03SCF11_s10_1text.pdf): First Order Autonomous Differential Equations
+- [S10_02_first-order-autonomous-differential-equa__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e56d0d4835f94e96d61d5182e4efc8d9_MIT18_03SCF11_s10_2text.pdf): First Order Autonomous Differential Equations
+- [S10_03_first-order-autonomous-differential-equa__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ff72affe28144bf699a256482ed58e0b_MIT18_03SCF11_s10_3appl.pdf): First Order Autonomous Differential Equations
+- [S11_00_linear-vs-nonlinear__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/cb62fdc138e0e0215759bee235f223ad_MIT18_03SCF11_s11_0intro.pdf): Linear vs. Nonlinear
+- [S11_01_linear-vs-nonlinear__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9bd3f75b7d91c9842dbfa72924ed7b5d_MIT18_03SCF11_s11_1text.pdf): Linear vs. Nonlinear
 
 **Unit II: Second Order Constant Coefficient Linear Equations**
 
-- [S12_00_modes-and-the-characteristic-equation__intro.pdf](lecture_notes/S12_00_modes-and-the-characteristic-equation__intro.pdf): Modes and the Characteristic Equation | videos: [1](https://www.youtube.com/watch?v=vP-oRQqmeg4), [2](https://www.youtube.com/watch?v=YQ7HEE8-OfA)
-- [S12_01_modes-and-the-characteristic-equation__text.pdf](lecture_notes/S12_01_modes-and-the-characteristic-equation__text.pdf): Modes and the Characteristic Equation
-- [S12_02_modes-and-the-characteristic-equation__the-characteristic-polynomial.pdf](lecture_notes/S12_02_modes-and-the-characteristic-equation__the-characteristic-polynomial.pdf): Modes and the Characteristic Equation: 18.03SCF11 text: The Characteristic Polynomial
-- [S12_02_modes-and-the-characteristic-equation__text.pdf](lecture_notes/S12_02_modes-and-the-characteristic-equation__text.pdf): Modes and the Characteristic Equation
-- [S12_04_modes-and-the-characteristic-equation__modes-and-roots.pdf](lecture_notes/S12_04_modes-and-the-characteristic-equation__modes-and-roots.pdf): Modes and the Characteristic Equation: 18.03SCF11 text: Modes and Roots
-- [S13_00_damped-harmonic-oscillators__intro.pdf](lecture_notes/S13_00_damped-harmonic-oscillators__intro.pdf): Damped Harmonic Oscillators | [video](https://www.youtube.com/watch?v=YQ7HEE8-OfA)
-- [S13_01_damped-harmonic-oscillators__text.pdf](lecture_notes/S13_01_damped-harmonic-oscillators__text.pdf): Damped Harmonic Oscillators
-- [S13_02_damped-harmonic-oscillators__text.pdf](lecture_notes/S13_02_damped-harmonic-oscillators__text.pdf): Damped Harmonic Oscillators
-- [S14_00_exponential-response__introduction.pdf](lecture_notes/S14_00_exponential-response__introduction.pdf): Exponential Response: 18.03SCF11 intro: Introduction | videos: [1](https://www.youtube.com/watch?v=9KbpbBMThTE), [2](https://www.youtube.com/watch?v=eyNm7XGJr4s), [3](https://www.youtube.com/watch?v=rZ3-nFV6l8w)
-- [S14_01_exponential-response__text.pdf](lecture_notes/S14_01_exponential-response__text.pdf): Exponential Response
-- [S14_02_exponential-response__text.pdf](lecture_notes/S14_02_exponential-response__text.pdf): Exponential Response
-- [S14_03_exponential-response__sinusoidal-input.pdf](lecture_notes/S14_03_exponential-response__sinusoidal-input.pdf): Exponential Response: 18.03SCF11 text: Sinusoidal Input
-- [S14_04_exponential-response__btext.pdf](lecture_notes/S14_04_exponential-response__btext.pdf): Exponential Response
-- [S14_04_exponential-response__text.pdf](lecture_notes/S14_04_exponential-response__text.pdf): Exponential Response
-- [S15_00_gain-and-phase-lag__intro.pdf](lecture_notes/S15_00_gain-and-phase-lag__intro.pdf): Gain and Phase Lag | [video](https://www.youtube.com/watch?v=eyNm7XGJr4s)
-- [S15_01_gain-and-phase-lag__atext.pdf](lecture_notes/S15_01_gain-and-phase-lag__atext.pdf): Gain and Phase Lag
-- [S15_01_gain-and-phase-lag__text.pdf](lecture_notes/S15_01_gain-and-phase-lag__text.pdf): Gain and Phase Lag
-- [S15_02_gain-and-phase-lag__text.pdf](lecture_notes/S15_02_gain-and-phase-lag__text.pdf): Gain and Phase Lag
-- [S16_00_undetermined-coefficients__intro.pdf](lecture_notes/S16_00_undetermined-coefficients__intro.pdf): Undetermined Coefficients
-- [S16_01_undetermined-coefficients__text.pdf](lecture_notes/S16_01_undetermined-coefficients__text.pdf): Undetermined Coefficients
-- [S16_03_undetermined-coefficients__text.pdf](lecture_notes/S16_03_undetermined-coefficients__text.pdf): Undetermined Coefficients
-- [S17_00_linear-operators-linear-time-invariance__intro.pdf](lecture_notes/S17_00_linear-operators-linear-time-invariance__intro.pdf): Linear Operators, Linear Time Invariance | [video](https://www.youtube.com/watch?v=9KbpbBMThTE)
-- [S17_01_linear-operators-linear-time-invariance__text.pdf](lecture_notes/S17_01_linear-operators-linear-time-invariance__text.pdf): Linear Operators, Linear Time Invariance
-- [S17_02_linear-operators-linear-time-invariance__text.pdf](lecture_notes/S17_02_linear-operators-linear-time-invariance__text.pdf): Linear Operators, Linear Time Invariance
-- [S17_03_linear-operators-linear-time-invariance__text.pdf](lecture_notes/S17_03_linear-operators-linear-time-invariance__text.pdf): Linear Operators, Linear Time Invariance
-- [S17_04_linear-operators-linear-time-invariance__example.pdf](lecture_notes/S17_04_linear-operators-linear-time-invariance__example.pdf): Linear Operators, Linear Time Invariance: 18.03SCF11 text: Example
-- [S17_05_linear-operators-linear-time-invariance__time-invariance.pdf](lecture_notes/S17_05_linear-operators-linear-time-invariance__time-invariance.pdf): Linear Operators, Linear Time Invariance: 18.03SCF11 text: Time Invariance
-- [S17_06_linear-operators-linear-time-invariance__proof-of-the-generalized-exponential-res.pdf](lecture_notes/S17_06_linear-operators-linear-time-invariance__proof-of-the-generalized-exponential-res.pdf): Linear Operators, Linear Time Invariance: 18.03SCF11 text: Proof of the Generalized Exponential Response Formula
-- [S18_00_pure-resonance__intro.pdf](lecture_notes/S18_00_pure-resonance__intro.pdf): Pure Resonance | [video](https://www.youtube.com/watch?v=Y9_zrupnz0Q)
-- [S18_01_pure-resonance__text.pdf](lecture_notes/S18_01_pure-resonance__text.pdf): Pure Resonance
-- [S18_02_pure-resonance__text.pdf](lecture_notes/S18_02_pure-resonance__text.pdf): Pure Resonance
-- [S19_00_frequency-response-and-practical-resonan__intro.pdf](lecture_notes/S19_00_frequency-response-and-practical-resonan__intro.pdf): Frequency Response and Practical Resonance
-- [S19_01_frequency-response-and-practical-resonan__text.pdf](lecture_notes/S19_01_frequency-response-and-practical-resonan__text.pdf): Frequency Response and Practical Resonance
-- [S19_02_frequency-response-and-practical-resonan__text.pdf](lecture_notes/S19_02_frequency-response-and-practical-resonan__text.pdf): Frequency Response and Practical Resonance
-- [S19_03_frequency-response-and-practical-resonan__mechanical-vibration-system-driving-thro.pdf](lecture_notes/S19_03_frequency-response-and-practical-resonan__mechanical-vibration-system-driving-thro.pdf): Frequency Response and Practical Resonance: 18.03SCF11 text: Mechanical Vibration System: Driving Through the Spring
-- [S19_04_frequency-response-and-practical-resonan__text.pdf](lecture_notes/S19_04_frequency-response-and-practical-resonan__text.pdf): Frequency Response and Practical Resonance
-- [S19_05_frequency-response-and-practical-resonan__appl.pdf](lecture_notes/S19_05_frequency-response-and-practical-resonan__appl.pdf): Frequency Response and Practical Resonance
-- [S19_06_frequency-response-and-practical-resonan__appl.pdf](lecture_notes/S19_06_frequency-response-and-practical-resonan__appl.pdf): Frequency Response and Practical Resonance
-- [S20_00_applications-lrc-circuits__intro.pdf](lecture_notes/S20_00_applications-lrc-circuits__intro.pdf): Applications: LRC Circuits
-- [S20_01_applications-lrc-circuits__text.pdf](lecture_notes/S20_01_applications-lrc-circuits__text.pdf): Applications: LRC Circuits
-- [S20_02_applications-lrc-circuits__impedance.pdf](lecture_notes/S20_02_applications-lrc-circuits__impedance.pdf): Applications: LRC Circuits: 18.03SCF11 text: Impedance
-- [S20_03_applications-lrc-circuits__appl.pdf](lecture_notes/S20_03_applications-lrc-circuits__appl.pdf): Applications: LRC Circuits
+- [S12_00_modes-and-the-characteristic-equation__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/dc32d4dc11be1aff1ed9fecef3e3d736_MIT18_03SCF11_s12_0intro.pdf): Modes and the Characteristic Equation | videos: [1](https://www.youtube.com/watch?v=vP-oRQqmeg4), [2](https://www.youtube.com/watch?v=YQ7HEE8-OfA)
+- [S12_01_modes-and-the-characteristic-equation__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0802ab7702a414e671971011d9db01d3_MIT18_03SCF11_s12_1text.pdf): Modes and the Characteristic Equation
+- [S12_02_modes-and-the-characteristic-equation__the-characteristic-polynomial.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8a67e7e0c66af86d1f680c115755b981_MIT18_03SCF11_s12_2btext.pdf): Modes and the Characteristic Equation: 18.03SCF11 text: The Characteristic Polynomial
+- [S12_02_modes-and-the-characteristic-equation__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/7d88acccb95a5ab72d6b244a75eee7af_MIT18_03SCF11_s12_2text.pdf): Modes and the Characteristic Equation
+- [S12_04_modes-and-the-characteristic-equation__modes-and-roots.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ea91ae824e246f63146357124f67e7bf_MIT18_03SCF11_s12_4text.pdf): Modes and the Characteristic Equation: 18.03SCF11 text: Modes and Roots
+- [S13_00_damped-harmonic-oscillators__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/44297df499f3bad7115152c0f152fd48_MIT18_03SCF11_s13_0intro.pdf): Damped Harmonic Oscillators | [video](https://www.youtube.com/watch?v=YQ7HEE8-OfA)
+- [S13_01_damped-harmonic-oscillators__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/911bc225e5913ba15517dbd70528c27a_MIT18_03SCF11_s13_1text.pdf): Damped Harmonic Oscillators
+- [S13_02_damped-harmonic-oscillators__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/7e212064ad281d00e1dac893b1f722a7_MIT18_03SCF11_s13_2text.pdf): Damped Harmonic Oscillators
+- [S14_00_exponential-response__introduction.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9b630c3edc2f03d5819d6c8835678e5a_MIT18_03SCF11_s14_0intro.pdf): Exponential Response: 18.03SCF11 intro: Introduction | videos: [1](https://www.youtube.com/watch?v=9KbpbBMThTE), [2](https://www.youtube.com/watch?v=eyNm7XGJr4s), [3](https://www.youtube.com/watch?v=rZ3-nFV6l8w)
+- [S14_01_exponential-response__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f6f873c46c7962c3bd0b257be2c303b2_MIT18_03SCF11_s14_1text.pdf): Exponential Response
+- [S14_02_exponential-response__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0db2831f0ab1f34903b0c37c10e6383b_MIT18_03SCF11_s14_2text.pdf): Exponential Response
+- [S14_03_exponential-response__sinusoidal-input.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/56aa808c3a193675f2c62ed8c6c836f9_MIT18_03SCF11_s14_3text.pdf): Exponential Response: 18.03SCF11 text: Sinusoidal Input
+- [S14_04_exponential-response__btext.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e8afa55195fcf21663780f126bf5d4c6_MIT18_03SCF11_s14_4btext.pdf): Exponential Response
+- [S14_04_exponential-response__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/db0d09cb638aeab0707e1e8b18d2169d_MIT18_03SCF11_s14_4text.pdf): Exponential Response
+- [S15_00_gain-and-phase-lag__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f3e3f4a1ee718e69df68f65ff983d4c2_MIT18_03SCF11_s15_0intro.pdf): Gain and Phase Lag | [video](https://www.youtube.com/watch?v=eyNm7XGJr4s)
+- [S15_01_gain-and-phase-lag__atext.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/7365c12cf9b45be36aff88d2cdae437a_MIT18_03SCF11_s15_1atext.pdf): Gain and Phase Lag
+- [S15_01_gain-and-phase-lag__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/c47f75a638f078a188836d387af526be_MIT18_03SCF11_s15_1text.pdf): Gain and Phase Lag
+- [S15_02_gain-and-phase-lag__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/88b313203acb2a8668de4578a404ffd5_MIT18_03SCF11_s15_2text.pdf): Gain and Phase Lag
+- [S16_00_undetermined-coefficients__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/6bf9fdfd096f7b93fe84f8124054c129_MIT18_03SCF11_s16_0intro.pdf): Undetermined Coefficients
+- [S16_01_undetermined-coefficients__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9d0e784821a7244dda5444311dea2251_MIT18_03SCF11_s16_1text.pdf): Undetermined Coefficients
+- [S16_03_undetermined-coefficients__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/cafe38b290e44d2cb2a2a8b303e41c8c_MIT18_03SCF11_s16_3text.pdf): Undetermined Coefficients
+- [S17_00_linear-operators-linear-time-invariance__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9f4b45ba5768d0101ef772f3958b1bf3_MIT18_03SCF11_s17_0intro.pdf): Linear Operators, Linear Time Invariance | [video](https://www.youtube.com/watch?v=9KbpbBMThTE)
+- [S17_01_linear-operators-linear-time-invariance__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/5e5b1171928a4df874f58abc1691a29e_MIT18_03SCF11_s17_1text.pdf): Linear Operators, Linear Time Invariance
+- [S17_02_linear-operators-linear-time-invariance__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0d56447023ec764fb2f3295da2458c4e_MIT18_03SCF11_s17_2text.pdf): Linear Operators, Linear Time Invariance
+- [S17_03_linear-operators-linear-time-invariance__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8df968a16a07334a7d14dadf2540e647_MIT18_03SCF11_s17_3text.pdf): Linear Operators, Linear Time Invariance
+- [S17_04_linear-operators-linear-time-invariance__example.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/3a93f22a9335f75ac746a02f761cb5b4_MIT18_03SCF11_s17_4text.pdf): Linear Operators, Linear Time Invariance: 18.03SCF11 text: Example
+- [S17_05_linear-operators-linear-time-invariance__time-invariance.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a94abb4de2e8ef0ccb188c3f16514719_MIT18_03SCF11_s17_5text.pdf): Linear Operators, Linear Time Invariance: 18.03SCF11 text: Time Invariance
+- [S17_06_linear-operators-linear-time-invariance__proof-of-the-generalized-exponential-res.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/126a06d9ea3f580dfb26d5b17aa4832b_MIT18_03SCF11_s17_6text.pdf): Linear Operators, Linear Time Invariance: 18.03SCF11 text: Proof of the Generalized Exponential Response Formula
+- [S18_00_pure-resonance__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/3655af30412e2aebd0de0067925e8eb1_MIT18_03SCF11_s18_0intro.pdf): Pure Resonance | [video](https://www.youtube.com/watch?v=Y9_zrupnz0Q)
+- [S18_01_pure-resonance__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/50553b283ca7133bddec2911bae27ea1_MIT18_03SCF11_s18_1text.pdf): Pure Resonance
+- [S18_02_pure-resonance__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a48abcf980f60d8b8b31ccf8cc2bba4a_MIT18_03SCF11_s18_2text.pdf): Pure Resonance
+- [S19_00_frequency-response-and-practical-resonan__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/b2962fa40f47d242488ffaac35090072_MIT18_03SCF11_s19_0intro.pdf): Frequency Response and Practical Resonance
+- [S19_01_frequency-response-and-practical-resonan__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/01f43faa006ba31278eb6e819c35a771_MIT18_03SCF11_s19_1text.pdf): Frequency Response and Practical Resonance
+- [S19_02_frequency-response-and-practical-resonan__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/4f6ba441e3d09f9e87b78dedb89fb1dc_MIT18_03SCF11_s19_2text.pdf): Frequency Response and Practical Resonance
+- [S19_03_frequency-response-and-practical-resonan__mechanical-vibration-system-driving-thro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a8b0a09548278895711a50d9babce7ff_MIT18_03SCF11_s19_3text.pdf): Frequency Response and Practical Resonance: 18.03SCF11 text: Mechanical Vibration System: Driving Through the Spring
+- [S19_04_frequency-response-and-practical-resonan__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/2fc9ba6ac49f94053d3407fe5227474d_MIT18_03SCF11_s19_4text.pdf): Frequency Response and Practical Resonance
+- [S19_05_frequency-response-and-practical-resonan__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/202e21acd37be9cc50dd82814caa1d3c_MIT18_03SCF11_s19_5appl.pdf): Frequency Response and Practical Resonance
+- [S19_06_frequency-response-and-practical-resonan__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/858a30c02ea4d0233603eb32bb44c3a9_MIT18_03SCF11_s19_6appl.pdf): Frequency Response and Practical Resonance
+- [S20_00_applications-lrc-circuits__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9706563126f30bacf567d5e75eb86210_MIT18_03SCF11_s20_0intro.pdf): Applications: LRC Circuits
+- [S20_01_applications-lrc-circuits__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/035929616dc2553a2fee2aa787a96652_MIT18_03SCF11_s20_1text.pdf): Applications: LRC Circuits
+- [S20_02_applications-lrc-circuits__impedance.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f94e3d44e68bbf402604a41386d7713b_MIT18_03SCF11_s20_2text.pdf): Applications: LRC Circuits: 18.03SCF11 text: Impedance
+- [S20_03_applications-lrc-circuits__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9ef66c391115572c927c04be9dff5321_MIT18_03SCF11_s20_3appl.pdf): Applications: LRC Circuits
 
 **Unit III: Fourier Series and Laplace Transform**
 
-- [S21_00_fourier-series-basics__intro.pdf](lecture_notes/S21_00_fourier-series-basics__intro.pdf): Fourier Series: Basics | videos: [1](https://www.youtube.com/watch?v=xWa5_OXI6VM), [2](https://www.youtube.com/watch?v=EWWw0jryj1A)
-- [S21_01_fourier-series-basics__text.pdf](lecture_notes/S21_01_fourier-series-basics__text.pdf): Fourier Series: Basics
-- [S21_04_fourier-series-basics__text.pdf](lecture_notes/S21_04_fourier-series-basics__text.pdf): Fourier Series: Basics
-- [S21_05_fourier-series-basics__text.pdf](lecture_notes/S21_05_fourier-series-basics__text.pdf): Fourier Series: Basics
-- [S21_06_fourier-series-basics__text.pdf](lecture_notes/S21_06_fourier-series-basics__text.pdf): Fourier Series: Basics
-- [S21_07_fourier-series-basics__text.pdf](lecture_notes/S21_07_fourier-series-basics__text.pdf): Fourier Series: Basics
-- [S22_00_operations-on-fourier-series__intro.pdf](lecture_notes/S22_00_operations-on-fourier-series__intro.pdf): Operations on Fourier Series | [video](https://www.youtube.com/watch?v=xWa5_OXI6VM)
-- [S22_02_operations-on-fourier-series__text.pdf](lecture_notes/S22_02_operations-on-fourier-series__text.pdf): Operations on Fourier Series
-- [S22_03_operations-on-fourier-series__text.pdf](lecture_notes/S22_03_operations-on-fourier-series__text.pdf): Operations on Fourier Series
-- [S22_04_operations-on-fourier-series__text.pdf](lecture_notes/S22_04_operations-on-fourier-series__text.pdf): Operations on Fourier Series
-- [S22_05_operations-on-fourier-series__text.pdf](lecture_notes/S22_05_operations-on-fourier-series__text.pdf): Operations on Fourier Series
-- [S22_06_operations-on-fourier-series__text.pdf](lecture_notes/S22_06_operations-on-fourier-series__text.pdf): Operations on Fourier Series
-- [S22_07_operations-on-fourier-series__text.pdf](lecture_notes/S22_07_operations-on-fourier-series__text.pdf): Operations on Fourier Series
-- [S22_09_operations-on-fourier-series__text.pdf](lecture_notes/S22_09_operations-on-fourier-series__text.pdf): Operations on Fourier Series
-- [S23_00_odes-with-periodic-input-resonance__intro.pdf](lecture_notes/S23_00_odes-with-periodic-input-resonance__intro.pdf): ODE's with Periodic Input, Resonance | [video](https://www.youtube.com/watch?v=yD0_EQLxHcw)
-- [S23_02_odes-with-periodic-input-resonance__appl.pdf](lecture_notes/S23_02_odes-with-periodic-input-resonance__appl.pdf): ODE's with Periodic Input, Resonance
-- [S23_05_odes-with-periodic-input-resonance__appl.pdf](lecture_notes/S23_05_odes-with-periodic-input-resonance__appl.pdf): ODE's with Periodic Input, Resonance
-- [S24_00_step-and-delta-functions-integrals-and-g__intro.pdf](lecture_notes/S24_00_step-and-delta-functions-integrals-and-g__intro.pdf): Step and Delta Functions: Integrals and Generalized Derivatives
-- [S24_01_step-and-delta-functions-integrals-and-g__text.pdf](lecture_notes/S24_01_step-and-delta-functions-integrals-and-g__text.pdf): Step and Delta Functions: Integrals and Generalized Derivatives
-- [S24_03_step-and-delta-functions-integrals-and-g__text.pdf](lecture_notes/S24_03_step-and-delta-functions-integrals-and-g__text.pdf): Step and Delta Functions: Integrals and Generalized Derivatives
-- [S25_00_unit-step-and-unit-impulse-response__intro.pdf](lecture_notes/S25_00_unit-step-and-unit-impulse-response__intro.pdf): Unit Step and Unit Impulse Response
-- [S25_01_unit-step-and-unit-impulse-response__text.pdf](lecture_notes/S25_01_unit-step-and-unit-impulse-response__text.pdf): Unit Step and Unit Impulse Response
-- [S25_02_unit-step-and-unit-impulse-response__text.pdf](lecture_notes/S25_02_unit-step-and-unit-impulse-response__text.pdf): Unit Step and Unit Impulse Response
-- [S25_04_unit-step-and-unit-impulse-response__text.pdf](lecture_notes/S25_04_unit-step-and-unit-impulse-response__text.pdf): Unit Step and Unit Impulse Response
-- [S25_06_unit-step-and-unit-impulse-response__text.pdf](lecture_notes/S25_06_unit-step-and-unit-impulse-response__text.pdf): Unit Step and Unit Impulse Response
-- [S25_07_unit-step-and-unit-impulse-response__second-order-unit-impulse-response.pdf](lecture_notes/S25_07_unit-step-and-unit-impulse-response__second-order-unit-impulse-response.pdf): Unit Step and Unit Impulse Response: 18.03SCF11 text: Second order Unit Impulse Response
-- [S25_09_unit-step-and-unit-impulse-response__text.pdf](lecture_notes/S25_09_unit-step-and-unit-impulse-response__text.pdf): Unit Step and Unit Impulse Response
-- [S26_00_convolution__intro.pdf](lecture_notes/S26_00_convolution__intro.pdf): Convolution | [video](https://www.youtube.com/watch?v=3ejfkMHr_DE)
-- [S26_01_convolution__definition-and-properties.pdf](lecture_notes/S26_01_convolution__definition-and-properties.pdf): Convolution: 18.03SCF11 text: Definition and Properties
-- [S26_02_convolution__greens-formula.pdf](lecture_notes/S26_02_convolution__greens-formula.pdf): Convolution: 18.03SCF11 text: Green's Formula
-- [S26_03_convolution__text.pdf](lecture_notes/S26_03_convolution__text.pdf): Convolution
-- [S26_04_convolution__text.pdf](lecture_notes/S26_04_convolution__text.pdf): Convolution
-- [S27_00_laplace-transform-basics__intro.pdf](lecture_notes/S27_00_laplace-transform-basics__intro.pdf): Laplace Transform: Basics | videos: [1](https://www.youtube.com/watch?v=qZHseRxAWZ8), [2](https://www.youtube.com/watch?v=sZ2qulI6GEk)
-- [S27_01_laplace-transform-basics__text.pdf](lecture_notes/S27_01_laplace-transform-basics__text.pdf): Laplace Transform: Basics
-- [S27_02_laplace-transform-basics__domain-of-f-s.pdf](lecture_notes/S27_02_laplace-transform-basics__domain-of-f-s.pdf): Laplace Transform: Basics: 18.03SCF11 text: Domain of F(s)
-- [S27_03_laplace-transform-basics__text.pdf](lecture_notes/S27_03_laplace-transform-basics__text.pdf): Laplace Transform: Basics
-- [S27_05_laplace-transform-basics__text.pdf](lecture_notes/S27_05_laplace-transform-basics__text.pdf): Laplace Transform: Basics
-- [S27_99_laplace-transform-basics__laplace-transform-table.pdf](lecture_notes/S27_99_laplace-transform-basics__laplace-transform-table.pdf): Laplace Transform: Basics
-- [S28_00_partial-fractions-and-inverse-laplace-tr__intro.pdf](lecture_notes/S28_00_partial-fractions-and-inverse-laplace-tr__intro.pdf): Partial Fractions and Inverse Laplace Transform | [video](https://www.youtube.com/watch?v=sZ2qulI6GEk)
-- [S28_01_partial-fractions-and-inverse-laplace-tr__text.pdf](lecture_notes/S28_01_partial-fractions-and-inverse-laplace-tr__text.pdf): Partial Fractions and Inverse Laplace Transform
-- [S28_02_partial-fractions-and-inverse-laplace-tr__text.pdf](lecture_notes/S28_02_partial-fractions-and-inverse-laplace-tr__text.pdf): Partial Fractions and Inverse Laplace Transform
-- [S28_03_partial-fractions-and-inverse-laplace-tr__text.pdf](lecture_notes/S28_03_partial-fractions-and-inverse-laplace-tr__text.pdf): Partial Fractions and Inverse Laplace Transform
-- [S28_04_partial-fractions-and-inverse-laplace-tr__text.pdf](lecture_notes/S28_04_partial-fractions-and-inverse-laplace-tr__text.pdf): Partial Fractions and Inverse Laplace Transform
-- [S28_99_partial-fractions-and-inverse-laplace-tr__laplace-transform-table.pdf](lecture_notes/S28_99_partial-fractions-and-inverse-laplace-tr__laplace-transform-table.pdf): Partial Fractions and Inverse Laplace Transform
-- [S29_00_laplace-transform-solving-initial-value__intro.pdf](lecture_notes/S29_00_laplace-transform-solving-initial-value__intro.pdf): Laplace Transform: Solving Initial Value Problems
-- [S29_01_laplace-transform-solving-initial-value__table-entries-derivative-rules.pdf](lecture_notes/S29_01_laplace-transform-solving-initial-value__table-entries-derivative-rules.pdf): Laplace Transform: Solving Initial Value Problems: 18.03SCF11 text: Table Entries: Derivative Rules
-- [S29_02_laplace-transform-solving-initial-value__precise-definition-of-laplace-inverse.pdf](lecture_notes/S29_02_laplace-transform-solving-initial-value__precise-definition-of-laplace-inverse.pdf): Laplace Transform: Solving Initial Value Problems: 18.03SCF11 text: Precise Definition of Laplace Inverse
-- [S29_03_laplace-transform-solving-initial-value__laplace-solving-initial-value-problems.pdf](lecture_notes/S29_03_laplace-transform-solving-initial-value__laplace-solving-initial-value-problems.pdf): Laplace Transform: Solving Initial Value Problems: 18.03SCF11 text: Laplace: Solving Initial Value Problems
-- [S29_04_laplace-transform-solving-initial-value__text.pdf](lecture_notes/S29_04_laplace-transform-solving-initial-value__text.pdf): Laplace Transform: Solving Initial Value Problems
-- [S29_05_laplace-transform-solving-initial-value__text.pdf](lecture_notes/S29_05_laplace-transform-solving-initial-value__text.pdf): Laplace Transform: Solving Initial Value Problems
-- [S29_99_laplace-transform-solving-initial-value__laplace-transform-table.pdf](lecture_notes/S29_99_laplace-transform-solving-initial-value__laplace-transform-table.pdf): Laplace Transform: Solving Initial Value Problems
-- [S30_00_transfer-system-and-weight-functions-gre__intro.pdf](lecture_notes/S30_00_transfer-system-and-weight-functions-gre__intro.pdf): Transfer (System) and Weight Functions, Green's Formula | [video](https://www.youtube.com/watch?v=3ejfkMHr_DE)
-- [S30_01_transfer-system-and-weight-functions-gre__text.pdf](lecture_notes/S30_01_transfer-system-and-weight-functions-gre__text.pdf): Transfer (System) and Weight Functions, Green's Formula
-- [S30_04_transfer-system-and-weight-functions-gre__text.pdf](lecture_notes/S30_04_transfer-system-and-weight-functions-gre__text.pdf): Transfer (System) and Weight Functions, Green's Formula
-- [S30_05_transfer-system-and-weight-functions-gre__text.pdf](lecture_notes/S30_05_transfer-system-and-weight-functions-gre__text.pdf): Transfer (System) and Weight Functions, Green's Formula
-- [S30_06_transfer-system-and-weight-functions-gre__text.pdf](lecture_notes/S30_06_transfer-system-and-weight-functions-gre__text.pdf): Transfer (System) and Weight Functions, Green's Formula
-- [S30_99_transfer-system-and-weight-functions-gre__laplace-transform-table.pdf](lecture_notes/S30_99_transfer-system-and-weight-functions-gre__laplace-transform-table.pdf): Transfer (System) and Weight Functions, Green's Formula
-- [S31_00_poles-amplitude-response-connection-to-e__intro.pdf](lecture_notes/S31_00_poles-amplitude-response-connection-to-e__intro.pdf): Poles, Amplitude Response, Connection to ERF
-- [S31_01_poles-amplitude-response-connection-to-e__text.pdf](lecture_notes/S31_01_poles-amplitude-response-connection-to-e__text.pdf): Poles, Amplitude Response, Connection to ERF
-- [S31_02_poles-amplitude-response-connection-to-e__pole-diagrams.pdf](lecture_notes/S31_02_poles-amplitude-response-connection-to-e__pole-diagrams.pdf): Poles, Amplitude Response, Connection to ERF: 18.03SCF11 text: Pole Diagrams
-- [S31_03_poles-amplitude-response-connection-to-e__text.pdf](lecture_notes/S31_03_poles-amplitude-response-connection-to-e__text.pdf): Poles, Amplitude Response, Connection to ERF
-- [S31_04_poles-amplitude-response-connection-to-e__text.pdf](lecture_notes/S31_04_poles-amplitude-response-connection-to-e__text.pdf): Poles, Amplitude Response, Connection to ERF
-- [S31_05_poles-amplitude-response-connection-to-e__appl.pdf](lecture_notes/S31_05_poles-amplitude-response-connection-to-e__appl.pdf): Poles, Amplitude Response, Connection to ERF
+- [S21_00_fourier-series-basics__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/bbd5d0826e540777e5978f1f6faffb63_MIT18_03SCF11_s21_0intro.pdf): Fourier Series: Basics | videos: [1](https://www.youtube.com/watch?v=xWa5_OXI6VM), [2](https://www.youtube.com/watch?v=EWWw0jryj1A)
+- [S21_01_fourier-series-basics__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/b5258beb40175f7ff9259d48959942dd_MIT18_03SCF11_s21_1text.pdf): Fourier Series: Basics
+- [S21_04_fourier-series-basics__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/73da5807cd279ff863cd8477ec268f99_MIT18_03SCF11_s21_4text.pdf): Fourier Series: Basics
+- [S21_05_fourier-series-basics__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/5333a9260c136fe463610f21d23f2b94_MIT18_03SCF11_s21_5text.pdf): Fourier Series: Basics
+- [S21_06_fourier-series-basics__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ccda4b154d62ec108ffbea95bd8fa3f7_MIT18_03SCF11_s21_6text.pdf): Fourier Series: Basics
+- [S21_07_fourier-series-basics__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/618691a1edaa81b0a75303e09b4cb4b5_MIT18_03SCF11_s21_7text.pdf): Fourier Series: Basics
+- [S22_00_operations-on-fourier-series__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/3ba2a2bb9c3a39da8ca1ed3aea398448_MIT18_03SCF11_s22_0intro.pdf): Operations on Fourier Series | [video](https://www.youtube.com/watch?v=xWa5_OXI6VM)
+- [S22_02_operations-on-fourier-series__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/64641a5fe58c7af62f7d8edf090b79e9_MIT18_03SCF11_s22_2text.pdf): Operations on Fourier Series
+- [S22_03_operations-on-fourier-series__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e7501e0f798e4c94c273c67f205f2386_MIT18_03SCF11_s22_3text.pdf): Operations on Fourier Series
+- [S22_04_operations-on-fourier-series__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/40b54a20f8f8cdcfb8ee12d5aa53123b_MIT18_03SCF11_s22_4text.pdf): Operations on Fourier Series
+- [S22_05_operations-on-fourier-series__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8e4435afa4190fbea3a462ee8f00a795_MIT18_03SCF11_s22_5text.pdf): Operations on Fourier Series
+- [S22_06_operations-on-fourier-series__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8a79dd44f3ff7a51a669a799231563d4_MIT18_03SCF11_s22_6text.pdf): Operations on Fourier Series
+- [S22_07_operations-on-fourier-series__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/05cce833730ffd3c39f420a41ad82fd6_MIT18_03SCF11_s22_7text.pdf): Operations on Fourier Series
+- [S22_09_operations-on-fourier-series__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e8958b64c161d84dcf7680d46bf62c86_MIT18_03SCF11_s22_9text.pdf): Operations on Fourier Series
+- [S23_00_odes-with-periodic-input-resonance__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9a4161fd1cdf902c8cfedb16ed4258cf_MIT18_03SCF11_s23_0intro.pdf): ODE's with Periodic Input, Resonance | [video](https://www.youtube.com/watch?v=yD0_EQLxHcw)
+- [S23_02_odes-with-periodic-input-resonance__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e0b5ae56c9d16d33fb327f32d11eb8c2_MIT18_03SCF11_s23_2appl.pdf): ODE's with Periodic Input, Resonance
+- [S23_05_odes-with-periodic-input-resonance__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/15f4ca73c3369b5c3633d181e1685625_MIT18_03SCF11_s23_5appl.pdf): ODE's with Periodic Input, Resonance
+- [S24_00_step-and-delta-functions-integrals-and-g__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/05464f09f414fd551e53d8cd7aad0bff_MIT18_03SCF11_s24_0intro.pdf): Step and Delta Functions: Integrals and Generalized Derivatives
+- [S24_01_step-and-delta-functions-integrals-and-g__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/fda8bf925aa8c622c9c29c26aa346662_MIT18_03SCF11_s24_1text.pdf): Step and Delta Functions: Integrals and Generalized Derivatives
+- [S24_03_step-and-delta-functions-integrals-and-g__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/5dbcb6e5e64c2877c7246586dbdd39a5_MIT18_03SCF11_s24_3text.pdf): Step and Delta Functions: Integrals and Generalized Derivatives
+- [S25_00_unit-step-and-unit-impulse-response__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/46b93b4f72dbae271796b85f9999054e_MIT18_03SCF11_s25_0intro.pdf): Unit Step and Unit Impulse Response
+- [S25_01_unit-step-and-unit-impulse-response__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/de5258d6ad8c3a06a1b989017c41061b_MIT18_03SCF11_s25_1text.pdf): Unit Step and Unit Impulse Response
+- [S25_02_unit-step-and-unit-impulse-response__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f44098dd2cb4c02e88f4c08f76b7bf75_MIT18_03SCF11_s25_2text.pdf): Unit Step and Unit Impulse Response
+- [S25_04_unit-step-and-unit-impulse-response__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8aad230eae44e97c79b1b4cbb3b55b6f_MIT18_03SCF11_s25_4text.pdf): Unit Step and Unit Impulse Response
+- [S25_06_unit-step-and-unit-impulse-response__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/3516c18d00eb4a2f4d7c6b66f1717389_MIT18_03SCF11_s25_6text.pdf): Unit Step and Unit Impulse Response
+- [S25_07_unit-step-and-unit-impulse-response__second-order-unit-impulse-response.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/dc47b92b968a26da6b7d3b14036feb51_MIT18_03SCF11_s25_7text.pdf): Unit Step and Unit Impulse Response: 18.03SCF11 text: Second order Unit Impulse Response
+- [S25_09_unit-step-and-unit-impulse-response__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ad3474812e9ce7c227b9569c7422d528_MIT18_03SCF11_s25_9text.pdf): Unit Step and Unit Impulse Response
+- [S26_00_convolution__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8fd0092b2fd8b8acbc1c71d719f85f7e_MIT18_03SCF11_s26_0intro.pdf): Convolution | [video](https://www.youtube.com/watch?v=3ejfkMHr_DE)
+- [S26_01_convolution__definition-and-properties.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9bc9abbd62a815fcef840fac5202e035_MIT18_03SCF11_s26_1text.pdf): Convolution: 18.03SCF11 text: Definition and Properties
+- [S26_02_convolution__greens-formula.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/d817b6b281c287ac6f99ad2ee2ddc0d8_MIT18_03SCF11_s26_2text.pdf): Convolution: 18.03SCF11 text: Green's Formula
+- [S26_03_convolution__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/96e406466d334148bd8f1a5166cbc0fe_MIT18_03SCF11_s26_3text.pdf): Convolution
+- [S26_04_convolution__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f061dfd0e7eaefcda1805e1a99ce7473_MIT18_03SCF11_s26_4text.pdf): Convolution
+- [S27_00_laplace-transform-basics__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f624c6a23c56b1fbfe1ea978006f305e_MIT18_03SCF11_s27_0intro.pdf): Laplace Transform: Basics | videos: [1](https://www.youtube.com/watch?v=qZHseRxAWZ8), [2](https://www.youtube.com/watch?v=sZ2qulI6GEk)
+- [S27_01_laplace-transform-basics__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/d40ad07a62996f6dad93b832f8de0e04_MIT18_03SCF11_s27_1text.pdf): Laplace Transform: Basics
+- [S27_02_laplace-transform-basics__domain-of-f-s.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/fff4420903d82c5c5c483e54566bc5ec_MIT18_03SCF11_s27_2text.pdf): Laplace Transform: Basics: 18.03SCF11 text: Domain of F(s)
+- [S27_03_laplace-transform-basics__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/2343f70cc426b469402f731015ac9719_MIT18_03SCF11_s27_3text.pdf): Laplace Transform: Basics
+- [S27_05_laplace-transform-basics__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8e19336e1e413c0e9ddbea5a2bc00321_MIT18_03SCF11_s27_5text.pdf): Laplace Transform: Basics
+- [S27_99_laplace-transform-basics__laplace-transform-table.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/7cd4420bec1158300964f622948ec4d7_MIT18_03SCF11_laptable27.pdf): Laplace Transform: Basics
+- [S28_00_partial-fractions-and-inverse-laplace-tr__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/d0d1ebc17a54c1be0b67e1d23bd2fa18_MIT18_03SCF11_s28_0intro.pdf): Partial Fractions and Inverse Laplace Transform | [video](https://www.youtube.com/watch?v=sZ2qulI6GEk)
+- [S28_01_partial-fractions-and-inverse-laplace-tr__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/b29fd70bac8c94d1fc2c7ce0dc459e39_MIT18_03SCF11_s28_1text.pdf): Partial Fractions and Inverse Laplace Transform
+- [S28_02_partial-fractions-and-inverse-laplace-tr__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/46cc7780ac785d64f294b67fc2357330_MIT18_03SCF11_s28_2text.pdf): Partial Fractions and Inverse Laplace Transform
+- [S28_03_partial-fractions-and-inverse-laplace-tr__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9e6690b77da1ec2c5264670b7ae002e3_MIT18_03SCF11_s28_3text.pdf): Partial Fractions and Inverse Laplace Transform
+- [S28_04_partial-fractions-and-inverse-laplace-tr__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/62ede1bd514cf4202d5fcdce8535edd1_MIT18_03SCF11_s28_4text.pdf): Partial Fractions and Inverse Laplace Transform
+- [S28_99_partial-fractions-and-inverse-laplace-tr__laplace-transform-table.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/85dc626b650812962946ac5540508cc3_MIT18_03SCF11_laptable28.pdf): Partial Fractions and Inverse Laplace Transform
+- [S29_00_laplace-transform-solving-initial-value__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ef173a5e67c974f9000478abbf59faa1_MIT18_03SCF11_s29_0intro.pdf): Laplace Transform: Solving Initial Value Problems
+- [S29_01_laplace-transform-solving-initial-value__table-entries-derivative-rules.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/22aba4126352ce0f76930d858d8dffa5_MIT18_03SCF11_s29_1text.pdf): Laplace Transform: Solving Initial Value Problems: 18.03SCF11 text: Table Entries: Derivative Rules
+- [S29_02_laplace-transform-solving-initial-value__precise-definition-of-laplace-inverse.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/93bc4d1fe9fadd1b4e78b90566cdc1e7_MIT18_03SCF11_s29_2text.pdf): Laplace Transform: Solving Initial Value Problems: 18.03SCF11 text: Precise Definition of Laplace Inverse
+- [S29_03_laplace-transform-solving-initial-value__laplace-solving-initial-value-problems.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/30364347a6539066d841ffd90fece5b6_MIT18_03SCF11_s29_3text.pdf): Laplace Transform: Solving Initial Value Problems: 18.03SCF11 text: Laplace: Solving Initial Value Problems
+- [S29_04_laplace-transform-solving-initial-value__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9c1a2c303728033238830f0592be3ab7_MIT18_03SCF11_s29_4text.pdf): Laplace Transform: Solving Initial Value Problems
+- [S29_05_laplace-transform-solving-initial-value__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f71359b8bb98e6bbb7ba591c349b6886_MIT18_03SCF11_s29_5text.pdf): Laplace Transform: Solving Initial Value Problems
+- [S29_99_laplace-transform-solving-initial-value__laplace-transform-table.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a85bae85be861b27bcbb0e5332483df2_MIT18_03SCF11_laptable29.pdf): Laplace Transform: Solving Initial Value Problems
+- [S30_00_transfer-system-and-weight-functions-gre__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/76bf1f57597793c877370e22c322aa71_MIT18_03SCF11_s30_0intro.pdf): Transfer (System) and Weight Functions, Green's Formula | [video](https://www.youtube.com/watch?v=3ejfkMHr_DE)
+- [S30_01_transfer-system-and-weight-functions-gre__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/941349ccabc51e8c116a86db62ba6566_MIT18_03SCF11_s30_1text.pdf): Transfer (System) and Weight Functions, Green's Formula
+- [S30_04_transfer-system-and-weight-functions-gre__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/5cf458254c45e882d88ab409b5b8b9db_MIT18_03SCF11_s30_4text.pdf): Transfer (System) and Weight Functions, Green's Formula
+- [S30_05_transfer-system-and-weight-functions-gre__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0d4d90053f2bb24f7551c78e2d1b21a2_MIT18_03SCF11_s30_5text.pdf): Transfer (System) and Weight Functions, Green's Formula
+- [S30_06_transfer-system-and-weight-functions-gre__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0813b8fa804663860899846a211c5537_MIT18_03SCF11_s30_6text.pdf): Transfer (System) and Weight Functions, Green's Formula
+- [S30_99_transfer-system-and-weight-functions-gre__laplace-transform-table.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/92358abc68cca2255b2a6ed6d1fa8974_MIT18_03SCF11_laptable30.pdf): Transfer (System) and Weight Functions, Green's Formula
+- [S31_00_poles-amplitude-response-connection-to-e__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a175190e38187b3b26eb322ab3b404b9_MIT18_03SCF11_s31_0intro.pdf): Poles, Amplitude Response, Connection to ERF
+- [S31_01_poles-amplitude-response-connection-to-e__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f27e6e56fcce3f8683efa52d546c6005_MIT18_03SCF11_s31_1text.pdf): Poles, Amplitude Response, Connection to ERF
+- [S31_02_poles-amplitude-response-connection-to-e__pole-diagrams.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/240f3b11fd6c1d81f8e1ed61e1683d8a_MIT18_03SCF11_s31_2text.pdf): Poles, Amplitude Response, Connection to ERF: 18.03SCF11 text: Pole Diagrams
+- [S31_03_poles-amplitude-response-connection-to-e__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a8b0706dd2f7d811deb867bce13ad3d6_MIT18_03SCF11_s31_3text.pdf): Poles, Amplitude Response, Connection to ERF
+- [S31_04_poles-amplitude-response-connection-to-e__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/211c12b23876e9f76c519a0a4cffa3a9_MIT18_03SCF11_s31_4text.pdf): Poles, Amplitude Response, Connection to ERF
+- [S31_05_poles-amplitude-response-connection-to-e__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a302fcccb14ae5b187325f413b736ebf_MIT18_03SCF11_s31_5appl.pdf): Poles, Amplitude Response, Connection to ERF
 
 **Unit IV: First-order Systems**
 
-- [S32_00_linear-systems__intro.pdf](lecture_notes/S32_00_linear-systems__intro.pdf): Linear Systems | [video](https://www.youtube.com/watch?v=MCrDzhpu3-s)
-- [S32_01_linear-systems__text.pdf](lecture_notes/S32_01_linear-systems__text.pdf): Linear Systems
-- [S32_06_linear-systems__text.pdf](lecture_notes/S32_06_linear-systems__text.pdf): Linear Systems
-- [S32_08_linear-systems__appl.pdf](lecture_notes/S32_08_linear-systems__appl.pdf): Linear Systems
-- [S32_09_linear-systems__the-companion-matrix.pdf](lecture_notes/S32_09_linear-systems__the-companion-matrix.pdf): Linear Systems: 18.03SCF11 text: The Companion Matrix
-- [S32_10_linear-systems__appl.pdf](lecture_notes/S32_10_linear-systems__appl.pdf): Linear Systems
-- [S33_00_matrix-methods-eigenvalues-and-normal-mo__intro.pdf](lecture_notes/S33_00_matrix-methods-eigenvalues-and-normal-mo__intro.pdf): Matrix Methods: Eigenvalues and Normal Modes | videos: [1](https://www.youtube.com/watch?v=hEtWqTPPXuc), [2](https://www.youtube.com/watch?v=heBvViSi9xQ)
-- [S33_01_matrix-methods-eigenvalues-and-normal-mo__text.pdf](lecture_notes/S33_01_matrix-methods-eigenvalues-and-normal-mo__text.pdf): Matrix Methods: Eigenvalues and Normal Modes
-- [S33_03_matrix-methods-eigenvalues-and-normal-mo__text.pdf](lecture_notes/S33_03_matrix-methods-eigenvalues-and-normal-mo__text.pdf): Matrix Methods: Eigenvalues and Normal Modes
-- [S33_04_matrix-methods-eigenvalues-and-normal-mo__general-case-eigenvalues-and-eigenvector.pdf](lecture_notes/S33_04_matrix-methods-eigenvalues-and-normal-mo__general-case-eigenvalues-and-eigenvector.pdf): Matrix Methods: Eigenvalues and Normal Modes: 18.03SCF11 text: General Case: Eigenvalues and Eigenvectors
-- [S33_05_matrix-methods-eigenvalues-and-normal-mo__worked-example-distinct-real-roots.pdf](lecture_notes/S33_05_matrix-methods-eigenvalues-and-normal-mo__worked-example-distinct-real-roots.pdf): Matrix Methods: Eigenvalues and Normal Modes: 18.03SCF11 text: Worked Example: Distinct Real Roots
-- [S33_06_matrix-methods-eigenvalues-and-normal-mo__appl.pdf](lecture_notes/S33_06_matrix-methods-eigenvalues-and-normal-mo__appl.pdf): Matrix Methods: Eigenvalues and Normal Modes
-- [S33_07_matrix-methods-eigenvalues-and-normal-mo__text.pdf](lecture_notes/S33_07_matrix-methods-eigenvalues-and-normal-mo__text.pdf): Matrix Methods: Eigenvalues and Normal Modes
-- [S33_08_matrix-methods-eigenvalues-and-normal-mo__text.pdf](lecture_notes/S33_08_matrix-methods-eigenvalues-and-normal-mo__text.pdf): Matrix Methods: Eigenvalues and Normal Modes
-- [S34_00_qualitative-behavior-phase-portraits__intro.pdf](lecture_notes/S34_00_qualitative-behavior-phase-portraits__intro.pdf): Qualitative Behavior: Phase Portraits | [video](https://www.youtube.com/watch?v=e3FfmXtkppM)
-- [S34_01_qualitative-behavior-phase-portraits__text.pdf](lecture_notes/S34_01_qualitative-behavior-phase-portraits__text.pdf): Qualitative Behavior: Phase Portraits
-- [S34_02_qualitative-behavior-phase-portraits__text.pdf](lecture_notes/S34_02_qualitative-behavior-phase-portraits__text.pdf): Qualitative Behavior: Phase Portraits
-- [S34_03_qualitative-behavior-phase-portraits__text.pdf](lecture_notes/S34_03_qualitative-behavior-phase-portraits__text.pdf): Qualitative Behavior: Phase Portraits
-- [S34_04_qualitative-behavior-phase-portraits__text.pdf](lecture_notes/S34_04_qualitative-behavior-phase-portraits__text.pdf): Qualitative Behavior: Phase Portraits
-- [S34_05_qualitative-behavior-phase-portraits__trace-determinant-diagram.pdf](lecture_notes/S34_05_qualitative-behavior-phase-portraits__trace-determinant-diagram.pdf): Qualitative Behavior: Phase Portraits: 18.03SCF11 text: Trace-Determinant Diagram
-- [S34_06_qualitative-behavior-phase-portraits__text.pdf](lecture_notes/S34_06_qualitative-behavior-phase-portraits__text.pdf): Qualitative Behavior: Phase Portraits
-- [S34_07_qualitative-behavior-phase-portraits__appl.pdf](lecture_notes/S34_07_qualitative-behavior-phase-portraits__appl.pdf): Qualitative Behavior: Phase Portraits
-- [S35_00_matrix-exponentials__intro.pdf](lecture_notes/S35_00_matrix-exponentials__intro.pdf): Matrix Exponentials | videos: [1](https://www.youtube.com/watch?v=zreI4HllD80), [2](https://www.youtube.com/watch?v=uNOyxQwIV8o), [3](https://www.youtube.com/watch?v=2SuTN8rpe4I)
-- [S35_01_matrix-exponentials__text.pdf](lecture_notes/S35_01_matrix-exponentials__text.pdf): Matrix Exponentials
-- [S35_02_matrix-exponentials__text.pdf](lecture_notes/S35_02_matrix-exponentials__text.pdf): Matrix Exponentials
-- [S35_03_matrix-exponentials__text.pdf](lecture_notes/S35_03_matrix-exponentials__text.pdf): Matrix Exponentials
-- [S35_04_matrix-exponentials__existence-and-uniqueness-and-superpositi.pdf](lecture_notes/S35_04_matrix-exponentials__existence-and-uniqueness-and-superpositi.pdf): Matrix Exponentials: 18.03SCF11 text: Existence and Uniqueness and Superposition in the General Case
-- [S35_05_matrix-exponentials__text.pdf](lecture_notes/S35_05_matrix-exponentials__text.pdf): Matrix Exponentials
-- [S35_06_matrix-exponentials__the-normalized-fundamental-matrix.pdf](lecture_notes/S35_06_matrix-exponentials__the-normalized-fundamental-matrix.pdf): Matrix Exponentials: 18.03SCF11 text: The Normalized Fundamental Matrix
-- [S35_07_matrix-exponentials__text.pdf](lecture_notes/S35_07_matrix-exponentials__text.pdf): Matrix Exponentials
-- [S35_08_matrix-exponentials__text.pdf](lecture_notes/S35_08_matrix-exponentials__text.pdf): Matrix Exponentials
-- [S36_00_nonlinear-systems__intro.pdf](lecture_notes/S36_00_nonlinear-systems__intro.pdf): Nonlinear Systems | [video](https://www.youtube.com/watch?v=kRR9EVzr4lc)
-- [S36_01_nonlinear-systems__text.pdf](lecture_notes/S36_01_nonlinear-systems__text.pdf): Nonlinear Systems
-- [S36_02_nonlinear-systems__text.pdf](lecture_notes/S36_02_nonlinear-systems__text.pdf): Nonlinear Systems
-- [S37_00_linearization-near-critical-points__intro.pdf](lecture_notes/S37_00_linearization-near-critical-points__intro.pdf): Linearization Near Critical Points | videos: [1](https://www.youtube.com/watch?v=kRR9EVzr4lc), [2](https://www.youtube.com/watch?v=UJG0f0BSX14)
-- [S37_01_linearization-near-critical-points__text.pdf](lecture_notes/S37_01_linearization-near-critical-points__text.pdf): Linearization Near Critical Points
-- [S37_02_linearization-near-critical-points__text.pdf](lecture_notes/S37_02_linearization-near-critical-points__text.pdf): Linearization Near Critical Points
-- [S37_03_linearization-near-critical-points__text.pdf](lecture_notes/S37_03_linearization-near-critical-points__text.pdf): Linearization Near Critical Points
-- [S37_04_linearization-near-critical-points__text.pdf](lecture_notes/S37_04_linearization-near-critical-points__text.pdf): Linearization Near Critical Points
-- [S38_00_limitations-of-the-linear-limit-cycles-a__intro.pdf](lecture_notes/S38_00_limitations-of-the-linear-limit-cycles-a__intro.pdf): Limitations of the Linear: Limit Cycles and Chaos | [video](https://www.youtube.com/watch?v=z-meBrqcy_I)
-- [S38_01_limitations-of-the-linear-limit-cycles-a__text.pdf](lecture_notes/S38_01_limitations-of-the-linear-limit-cycles-a__text.pdf): Limitations of the Linear: Limit Cycles and Chaos
-- [S38_02_limitations-of-the-linear-limit-cycles-a__text.pdf](lecture_notes/S38_02_limitations-of-the-linear-limit-cycles-a__text.pdf): Limitations of the Linear: Limit Cycles and Chaos
-- [S38_03_limitations-of-the-linear-limit-cycles-a__text.pdf](lecture_notes/S38_03_limitations-of-the-linear-limit-cycles-a__text.pdf): Limitations of the Linear: Limit Cycles and Chaos
-- [S38_04_limitations-of-the-linear-limit-cycles-a__text.pdf](lecture_notes/S38_04_limitations-of-the-linear-limit-cycles-a__text.pdf): Limitations of the Linear: Limit Cycles and Chaos
-- [S38_05_limitations-of-the-linear-limit-cycles-a__text.pdf](lecture_notes/S38_05_limitations-of-the-linear-limit-cycles-a__text.pdf): Limitations of the Linear: Limit Cycles and Chaos
-- [S23_01___example-simple-harmonic-oscillator.pdf](lecture_notes/S23_01___example-simple-harmonic-oscillator.pdf): : 18.03SCF11 text: Example: Simple Harmonic Oscillator
-- [S23_03___example-damped-harmonic-oscillator.pdf](lecture_notes/S23_03___example-damped-harmonic-oscillator.pdf): : 18.03SCF11 text: Example: Damped Harmonic Oscillator
-- [S23_04___general-case.pdf](lecture_notes/S23_04___general-case.pdf): : 18.03SCF11 text: General Case
-- [S25_06___second-order-unit-step-response.pdf](lecture_notes/S25_06___second-order-unit-step-response.pdf): : 18.03SCF11 text: Second order Unit Step Response
-- [S32_03___review-of-vectors-and-matrices.pdf](lecture_notes/S32_03___review-of-vectors-and-matrices.pdf): : 18.03SCF11 text: Review of Vectors and Matrices
-- [S33_08___repeated-eigenvalues.pdf](lecture_notes/S33_08___repeated-eigenvalues.pdf): : 18.03SCF11 text: Repeated Eigenvalues
-- [S34_01_the-phase-plane__the-phase-plane.pdf](lecture_notes/S34_01_the-phase-plane__the-phase-plane.pdf): The Phase Plane: 18.03SCF11 course notes: The Phase Plane
-- [S34_01_the-phase-plane__the-phase-plane_2.pdf](lecture_notes/S34_01_the-phase-plane__the-phase-plane_2.pdf): The Phase Plane: 18.03SCF11 text: The Phase Plane
-- [S34_06_the-phase-plane__appendix-a-computer-generated-portrait-g.pdf](lecture_notes/S34_06_the-phase-plane__appendix-a-computer-generated-portrait-g.pdf): The Phase Plane: 18.03SCF11 text: Appendix: A Computer-Generated Portrait Gallery
-- [S35_02___the-existence-and-uniqueness-theorem-for.pdf](lecture_notes/S35_02___the-existence-and-uniqueness-theorem-for.pdf): : 18.03SCF11 text: The Existence and Uniqueness Theorem for Linear Systems
-- [S35_08___inhomogeneous-case-variation-of-paramete.pdf](lecture_notes/S35_08___inhomogeneous-case-variation-of-paramete.pdf): : 18.03SCF11 text: Inhomogeneous Case: Variation of Parameters Formula
+- [S32_00_linear-systems__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/01042d224a0b915a5d38feb1a34c3510_MIT18_03SCF11_s32_0intro.pdf): Linear Systems | [video](https://www.youtube.com/watch?v=MCrDzhpu3-s)
+- [S32_01_linear-systems__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/4bb4e6f6541b1a8ff20a21a9ec1dc4e1_MIT18_03SCF11_s32_1text.pdf): Linear Systems
+- [S32_06_linear-systems__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0811dc28e292e1b3743c6c303ee4e6dd_MIT18_03SCF11_s32_6text.pdf): Linear Systems
+- [S32_08_linear-systems__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/94dc5d4ef9a2fd1e7f5535804815e2cc_MIT18_03SCF11_s32_8appl.pdf): Linear Systems
+- [S32_09_linear-systems__the-companion-matrix.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f1cedd18c1ece0045e03d9bd8ff63ca8_MIT18_03SCF11_s32_9text.pdf): Linear Systems: 18.03SCF11 text: The Companion Matrix
+- [S32_10_linear-systems__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/9b30f68d2ba99817218cab6e370ed0ae_MIT18_03SCF11_s32_10appl.pdf): Linear Systems
+- [S33_00_matrix-methods-eigenvalues-and-normal-mo__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ba6c595652e31c552f8491ec067fc762_MIT18_03SCF11_s33_0intro.pdf): Matrix Methods: Eigenvalues and Normal Modes | videos: [1](https://www.youtube.com/watch?v=hEtWqTPPXuc), [2](https://www.youtube.com/watch?v=heBvViSi9xQ)
+- [S33_01_matrix-methods-eigenvalues-and-normal-mo__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/d05335a8ccc1e6c321db5860fb30714d_MIT18_03SCF11_s33_1text.pdf): Matrix Methods: Eigenvalues and Normal Modes
+- [S33_03_matrix-methods-eigenvalues-and-normal-mo__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a3945a47e7549aeaf08b76f9d98f5c28_MIT18_03SCF11_s33_3text.pdf): Matrix Methods: Eigenvalues and Normal Modes
+- [S33_04_matrix-methods-eigenvalues-and-normal-mo__general-case-eigenvalues-and-eigenvector.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/529e451e6243dd52aae0f184f882b986_MIT18_03SCF11_s33_4text.pdf): Matrix Methods: Eigenvalues and Normal Modes: 18.03SCF11 text: General Case: Eigenvalues and Eigenvectors
+- [S33_05_matrix-methods-eigenvalues-and-normal-mo__worked-example-distinct-real-roots.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/2659ec3722be2ef04b5aabf93331329f_MIT18_03SCF11_s33_5text.pdf): Matrix Methods: Eigenvalues and Normal Modes: 18.03SCF11 text: Worked Example: Distinct Real Roots
+- [S33_06_matrix-methods-eigenvalues-and-normal-mo__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/bc6a3d0f990727881c808a11d49a83f9_MIT18_03SCF11_s33_6appl.pdf): Matrix Methods: Eigenvalues and Normal Modes
+- [S33_07_matrix-methods-eigenvalues-and-normal-mo__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a9fea43fe0a632b64d08223fdf472249_MIT18_03SCF11_s33_7text.pdf): Matrix Methods: Eigenvalues and Normal Modes
+- [S33_08_matrix-methods-eigenvalues-and-normal-mo__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/051316d5fa93f560934d3e410f8d153d_MIT18_03SCF11_s33_8text.pdf): Matrix Methods: Eigenvalues and Normal Modes
+- [S34_00_qualitative-behavior-phase-portraits__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/40835b11ab91d8dda674152eeebc65cb_MIT18_03SCF11_s34_0intro.pdf): Qualitative Behavior: Phase Portraits | [video](https://www.youtube.com/watch?v=e3FfmXtkppM)
+- [S34_01_qualitative-behavior-phase-portraits__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/d7d56395c644c49708d3425ee4b35753_MIT18_03SCF11_s34_1text.pdf): Qualitative Behavior: Phase Portraits
+- [S34_02_qualitative-behavior-phase-portraits__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/f64bc0fdfcaadca3185bc1cfa495e199_MIT18_03SCF11_s34_2text.pdf): Qualitative Behavior: Phase Portraits
+- [S34_03_qualitative-behavior-phase-portraits__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/08423f49d8fdba79095d985a38a6daba_MIT18_03SCF11_s34_3text.pdf): Qualitative Behavior: Phase Portraits
+- [S34_04_qualitative-behavior-phase-portraits__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/6c180f94305317de456fcc67b9900ddd_MIT18_03SCF11_s34_4text.pdf): Qualitative Behavior: Phase Portraits
+- [S34_05_qualitative-behavior-phase-portraits__trace-determinant-diagram.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/06df29b1358ab10b787e32ae3c050ff1_MIT18_03SCF11_s34_5text.pdf): Qualitative Behavior: Phase Portraits: 18.03SCF11 text: Trace-Determinant Diagram
+- [S34_06_qualitative-behavior-phase-portraits__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e653f108a2f0c6f3be2c3feaf7a5e13f_MIT18_03SCF11_s34_6text.pdf): Qualitative Behavior: Phase Portraits
+- [S34_07_qualitative-behavior-phase-portraits__appl.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/a3406c6441c0d3711a188af7f0dbfe4d_MIT18_03SCF11_s34_7appl.pdf): Qualitative Behavior: Phase Portraits
+- [S35_00_matrix-exponentials__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/1c0d362991174a676fd811af37128896_MIT18_03SCF11_s35_0intro.pdf): Matrix Exponentials | videos: [1](https://www.youtube.com/watch?v=zreI4HllD80), [2](https://www.youtube.com/watch?v=uNOyxQwIV8o), [3](https://www.youtube.com/watch?v=2SuTN8rpe4I)
+- [S35_01_matrix-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0576eaa972df1b7d8c170a9a59c8d241_MIT18_03SCF11_s35_1text.pdf): Matrix Exponentials
+- [S35_02_matrix-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e561adbeb379370e855363c7a9a22db8_MIT18_03SCF11_s35_2text.pdf): Matrix Exponentials
+- [S35_03_matrix-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/af06a8e18c0831ddca1cee9564b37839_MIT18_03SCF11_s35_3text.pdf): Matrix Exponentials
+- [S35_04_matrix-exponentials__existence-and-uniqueness-and-superpositi.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8ae57eb392d85ce692965b97dda608fc_MIT18_03SCF11_s35_4text.pdf): Matrix Exponentials: 18.03SCF11 text: Existence and Uniqueness and Superposition in the General Case
+- [S35_05_matrix-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/d02e220fcd3725854b89060ba5c3b844_MIT18_03SCF11_s35_5text.pdf): Matrix Exponentials
+- [S35_06_matrix-exponentials__the-normalized-fundamental-matrix.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/843a866acaa14009ace69ff67c99a0a6_MIT18_03SCF11_s35_6text.pdf): Matrix Exponentials: 18.03SCF11 text: The Normalized Fundamental Matrix
+- [S35_07_matrix-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/0ce856b9367d1de2fcd774815cc7b137_MIT18_03SCF11_s35_7text.pdf): Matrix Exponentials
+- [S35_08_matrix-exponentials__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/607e509b4958117397e14f00549bd48f_MIT18_03SCF11_s35_8text.pdf): Matrix Exponentials
+- [S36_00_nonlinear-systems__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/83dfd4922e02c29f7ba939d7ddad30ce_MIT18_03SCF11_s36_0intro.pdf): Nonlinear Systems | [video](https://www.youtube.com/watch?v=kRR9EVzr4lc)
+- [S36_01_nonlinear-systems__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/4cd6dfe9f161797adde4092a27f76cd8_MIT18_03SCF11_s36_1text.pdf): Nonlinear Systems
+- [S36_02_nonlinear-systems__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/21296ad5e24d27d35d9b8514c988a3b4_MIT18_03SCF11_s36_2text.pdf): Nonlinear Systems
+- [S37_00_linearization-near-critical-points__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/38a473a2ee68aafe46dd3d0445b0dffd_MIT18_03SCF11_s37_0intro.pdf): Linearization Near Critical Points | videos: [1](https://www.youtube.com/watch?v=kRR9EVzr4lc), [2](https://www.youtube.com/watch?v=UJG0f0BSX14)
+- [S37_01_linearization-near-critical-points__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/3370370918427f8082e56d3c9f2aac6e_MIT18_03SCF11_s37_1text.pdf): Linearization Near Critical Points
+- [S37_02_linearization-near-critical-points__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/03e7200f66cf5e093eaa1d08eb18a224_MIT18_03SCF11_s37_2text.pdf): Linearization Near Critical Points
+- [S37_03_linearization-near-critical-points__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/e3a2aaca5cca8fb85cb48631609351d3_MIT18_03SCF11_s37_3text.pdf): Linearization Near Critical Points
+- [S37_04_linearization-near-critical-points__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/d64bd7cc2922c27582629d45f3cdb5a3_MIT18_03SCF11_s37_4text.pdf): Linearization Near Critical Points
+- [S38_00_limitations-of-the-linear-limit-cycles-a__intro.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ea6e55ad7e5f7a079dbeae73a34015b5_MIT18_03SCF11_s38_0intro.pdf): Limitations of the Linear: Limit Cycles and Chaos | [video](https://www.youtube.com/watch?v=z-meBrqcy_I)
+- [S38_01_limitations-of-the-linear-limit-cycles-a__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/60663aac295434609a3d0dc9b31b42c4_MIT18_03SCF11_s38_1text.pdf): Limitations of the Linear: Limit Cycles and Chaos
+- [S38_02_limitations-of-the-linear-limit-cycles-a__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/da4cf3e036c854c6e5d6af9f6df89ada_MIT18_03SCF11_s38_2text.pdf): Limitations of the Linear: Limit Cycles and Chaos
+- [S38_03_limitations-of-the-linear-limit-cycles-a__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/4302b41e6027d5c636dba89a02871638_MIT18_03SCF11_s38_3text.pdf): Limitations of the Linear: Limit Cycles and Chaos
+- [S38_04_limitations-of-the-linear-limit-cycles-a__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/8d1d4696db2a6e6ead426774040c9afd_MIT18_03SCF11_s38_4text.pdf): Limitations of the Linear: Limit Cycles and Chaos
+- [S38_05_limitations-of-the-linear-limit-cycles-a__text.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/7f266a36841326e92035f555c26eacf6_MIT18_03SCF11_s38_5text.pdf): Limitations of the Linear: Limit Cycles and Chaos
+- [S23_01___example-simple-harmonic-oscillator.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s23_1text.pdf): : 18.03SCF11 text: Example: Simple Harmonic Oscillator
+- [S23_03___example-damped-harmonic-oscillator.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s23_3text.pdf): : 18.03SCF11 text: Example: Damped Harmonic Oscillator
+- [S23_04___general-case.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s23_4text.pdf): : 18.03SCF11 text: General Case
+- [S25_06___second-order-unit-step-response.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s25_6text.pdf): : 18.03SCF11 text: Second order Unit Step Response
+- [S32_03___review-of-vectors-and-matrices.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s32_3text.pdf): : 18.03SCF11 text: Review of Vectors and Matrices
+- [S33_08___repeated-eigenvalues.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s33_8text.pdf): : 18.03SCF11 text: Repeated Eigenvalues
+- [S34_01_the-phase-plane__the-phase-plane.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s34_1text_new.pdf): The Phase Plane: 18.03SCF11 course notes: The Phase Plane
+- [S34_01_the-phase-plane__the-phase-plane_2.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s34_1text.pdf): The Phase Plane: 18.03SCF11 text: The Phase Plane
+- [S34_06_the-phase-plane__appendix-a-computer-generated-portrait-g.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s34_6text.pdf): The Phase Plane: 18.03SCF11 text: Appendix: A Computer-Generated Portrait Gallery
+- [S35_02___the-existence-and-uniqueness-theorem-for.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s35_2text.pdf): : 18.03SCF11 text: The Existence and Uniqueness Theorem for Linear Systems
+- [S35_08___inhomogeneous-case-variation-of-paramete.pdf](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/mit18_03scf11_s35_8text.pdf): : 18.03SCF11 text: Inhomogeneous Case: Variation of Parameters Formula
 
 ---
 Source: MIT OpenCourseWare, CC BY-NC-SA 4.0. Files taken from the official OCW full-course download.

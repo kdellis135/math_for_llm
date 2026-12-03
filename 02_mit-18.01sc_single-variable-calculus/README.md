@@ -11,6 +11,8 @@
 
 ## What is in this folder
 
+> **Links:** every file link below goes to the original online copy (MIT OCW or the course site). The file names are the ones used in the local download, which is not stored in this repo.
+
 OCW Scholar notes, numbered by session. Some sessions have several PDFs (a, b, c...); read them in that order.
 
 ### `lecture_notes/` (272 files)
@@ -18,290 +20,290 @@ OCW Scholar notes, numbered by session. Some sessions have several PDFs (a, b, c
 
 **1. Differentiation**
 
-- [S001a_introduction-to-derivatives.pdf](lecture_notes/S001a_introduction-to-derivatives.pdf): Session 1: Introduction to Derivatives | [video](https://www.youtube.com/watch?v=7K1sB05pE0A)
-- [S001b_introduction-to-derivatives.pdf](lecture_notes/S001b_introduction-to-derivatives.pdf): Session 1: Introduction to Derivatives
-- [S001c_introduction-to-derivatives.pdf](lecture_notes/S001c_introduction-to-derivatives.pdf): Session 1: Introduction to Derivatives
-- [S001d_introduction-to-derivatives.pdf](lecture_notes/S001d_introduction-to-derivatives.pdf): Session 1: Introduction to Derivatives
-- [S001e_introduction-to-derivatives.pdf](lecture_notes/S001e_introduction-to-derivatives.pdf): Session 1: Introduction to Derivatives
-- [S001z-lec1ses1ex1-secants_introduction-to-derivatives.pdf](lecture_notes/S001z-lec1ses1ex1-secants_introduction-to-derivatives.pdf): Session 1: Introduction to Derivatives
-- [S002a_examples-of-derivatives.pdf](lecture_notes/S002a_examples-of-derivatives.pdf): Session 2: Examples of Derivatives | [video](https://www.youtube.com/watch?v=7K1sB05pE0A)
-- [S002b_examples-of-derivatives.pdf](lecture_notes/S002b_examples-of-derivatives.pdf): Session 2: Examples of Derivatives
-- [S002c_examples-of-derivatives.pdf](lecture_notes/S002c_examples-of-derivatives.pdf): Session 2: Examples of Derivatives
-- [S002d_examples-of-derivatives.pdf](lecture_notes/S002d_examples-of-derivatives.pdf): Session 2: Examples of Derivatives
-- [S003a_derivative-as-rate-of-change.pdf](lecture_notes/S003a_derivative-as-rate-of-change.pdf): Session 3: Derivative as Rate of Change | [video](https://www.youtube.com/watch?v=ryLdyDrBfvI)
-- [S003b_derivative-as-rate-of-change.pdf](lecture_notes/S003b_derivative-as-rate-of-change.pdf): Session 3: Derivative as Rate of Change
-- [S003c_derivative-as-rate-of-change.pdf](lecture_notes/S003c_derivative-as-rate-of-change.pdf): Session 3: Derivative as Rate of Change
-- [S003d_derivative-as-rate-of-change.pdf](lecture_notes/S003d_derivative-as-rate-of-change.pdf): Session 3: Derivative as Rate of Change
-- [S004a_limits-and-continuity.pdf](lecture_notes/S004a_limits-and-continuity.pdf): Session 4: Limits and Continuity | [video](https://www.youtube.com/watch?v=ryLdyDrBfvI)
-- [S004b_limits-and-continuity.pdf](lecture_notes/S004b_limits-and-continuity.pdf): Session 4: Limits and Continuity
-- [S005a_discontinuity.pdf](lecture_notes/S005a_discontinuity.pdf): Session 5: Discontinuity | [video](https://www.youtube.com/watch?v=ryLdyDrBfvI)
-- [S005b_discontinuity.pdf](lecture_notes/S005b_discontinuity.pdf): Session 5: Discontinuity
-- [S005c_discontinuity.pdf](lecture_notes/S005c_discontinuity.pdf): Session 5: Discontinuity
-- [S005d_discontinuity.pdf](lecture_notes/S005d_discontinuity.pdf): Session 5: Discontinuity
-- [S005e_discontinuity.pdf](lecture_notes/S005e_discontinuity.pdf): Session 5: Discontinuity
-- [S006a_calculating-derivatives.pdf](lecture_notes/S006a_calculating-derivatives.pdf): Session 6: Calculating Derivatives | [video](https://www.youtube.com/watch?v=kCPVBl953eY)
-- [S006b_calculating-derivatives.pdf](lecture_notes/S006b_calculating-derivatives.pdf): Session 6: Calculating Derivatives
-- [S007a_derivatives-of-sine-and-cosine.pdf](lecture_notes/S007a_derivatives-of-sine-and-cosine.pdf): Session 7: Derivatives of Sine and Cosine | [video](https://www.youtube.com/watch?v=kCPVBl953eY)
-- [S007b_derivatives-of-sine-and-cosine.pdf](lecture_notes/S007b_derivatives-of-sine-and-cosine.pdf): Session 7: Derivatives of Sine and Cosine
-- [S008a_limits-of-sine-and-cosine.pdf](lecture_notes/S008a_limits-of-sine-and-cosine.pdf): Session 8: Limits of Sine and Cosine | [video](https://www.youtube.com/watch?v=kCPVBl953eY)
-- [S008b_limits-of-sine-and-cosine.pdf](lecture_notes/S008b_limits-of-sine-and-cosine.pdf): Session 8: Limits of Sine and Cosine
-- [S008c_limits-of-sine-and-cosine.pdf](lecture_notes/S008c_limits-of-sine-and-cosine.pdf): Session 8: Limits of Sine and Cosine
-- [S008d_limits-of-sine-and-cosine.pdf](lecture_notes/S008d_limits-of-sine-and-cosine.pdf): Session 8: Limits of Sine and Cosine
-- [S009a_product-rule.pdf](lecture_notes/S009a_product-rule.pdf): Session 9: Product Rule | videos: [1](https://www.youtube.com/watch?v=kCPVBl953eY), [2](https://www.youtube.com/watch?v=4sTKcvYMNxk)
-- [S009b_product-rule.pdf](lecture_notes/S009b_product-rule.pdf): Session 9: Product Rule
-- [S009c_product-rule.pdf](lecture_notes/S009c_product-rule.pdf): Session 9: Product Rule
-- [S010a_quotient-rule.pdf](lecture_notes/S010a_quotient-rule.pdf): Session 10: Quotient Rule | [video](https://www.youtube.com/watch?v=4sTKcvYMNxk)
-- [S010b_quotient-rule.pdf](lecture_notes/S010b_quotient-rule.pdf): Session 10: Quotient Rule
-- [S011a_chain-rule.pdf](lecture_notes/S011a_chain-rule.pdf): Session 11: Chain Rule | [video](https://www.youtube.com/watch?v=4sTKcvYMNxk)
-- [S011b_chain-rule.pdf](lecture_notes/S011b_chain-rule.pdf): Session 11: Chain Rule
-- [S012a_higher-derivatives.pdf](lecture_notes/S012a_higher-derivatives.pdf): Session 12: Higher Derivatives | [video](https://www.youtube.com/watch?v=4sTKcvYMNxk)
-- [S012b_higher-derivatives.pdf](lecture_notes/S012b_higher-derivatives.pdf): Session 12: Higher Derivatives
-- [S013a_implicit-differentiation.pdf](lecture_notes/S013a_implicit-differentiation.pdf): Session 13: Implicit Differentiation | [video](https://www.youtube.com/watch?v=5q_3FDOkVRQ)
-- [S013b_implicit-differentiation.pdf](lecture_notes/S013b_implicit-differentiation.pdf): Session 13: Implicit Differentiation
-- [S014a_examples-of-implicit-differentiation.pdf](lecture_notes/S014a_examples-of-implicit-differentiation.pdf): Session 14: Examples of Implicit Differentiation | [video](https://www.youtube.com/watch?v=5q_3FDOkVRQ)
-- [S014b_examples-of-implicit-differentiation.pdf](lecture_notes/S014b_examples-of-implicit-differentiation.pdf): Session 14: Examples of Implicit Differentiation
-- [S014c_examples-of-implicit-differentiation.pdf](lecture_notes/S014c_examples-of-implicit-differentiation.pdf): Session 14: Examples of Implicit Differentiation
-- [S015a_implicit-differentiation-and-inverse-functions.pdf](lecture_notes/S015a_implicit-differentiation-and-inverse-functions.pdf): Session 15: Implicit Differentiation and Inverse Functions | [video](https://www.youtube.com/watch?v=5q_3FDOkVRQ)
-- [S015b_implicit-differentiation-and-inverse-functions.pdf](lecture_notes/S015b_implicit-differentiation-and-inverse-functions.pdf): Session 15: Implicit Differentiation and Inverse Functions
-- [S015c_implicit-differentiation-and-inverse-functions.pdf](lecture_notes/S015c_implicit-differentiation-and-inverse-functions.pdf): Session 15: Implicit Differentiation and Inverse Functions
-- [S016a_the-derivative-of-a-x.pdf](lecture_notes/S016a_the-derivative-of-a-x.pdf): Session 16: The Derivative of a^x | [video](https://www.youtube.com/watch?v=9v25gg2qJYE)
-- [S016b_the-derivative-of-a-x.pdf](lecture_notes/S016b_the-derivative-of-a-x.pdf): Session 16: The Derivative of a^x
-- [S016c_the-derivative-of-a-x.pdf](lecture_notes/S016c_the-derivative-of-a-x.pdf): Session 16: The Derivative of a^x
-- [S016d_the-derivative-of-a-x.pdf](lecture_notes/S016d_the-derivative-of-a-x.pdf): Session 16: The Derivative of a^x
-- [S017a_the-exponential-function-its-derivative-and-its-inverse.pdf](lecture_notes/S017a_the-exponential-function-its-derivative-and-its-inverse.pdf): Session 17: The Exponential Function, its Derivative, and its Inverse | [video](https://www.youtube.com/watch?v=9v25gg2qJYE)
-- [S017b_the-exponential-function-its-derivative-and-its-inverse.pdf](lecture_notes/S017b_the-exponential-function-its-derivative-and-its-inverse.pdf): Session 17: The Exponential Function, its Derivative, and its Inverse
-- [S017c_the-exponential-function-its-derivative-and-its-inverse.pdf](lecture_notes/S017c_the-exponential-function-its-derivative-and-its-inverse.pdf): Session 17: The Exponential Function, its Derivative, and its Inverse
-- [S017d_the-exponential-function-its-derivative-and-its-inverse.pdf](lecture_notes/S017d_the-exponential-function-its-derivative-and-its-inverse.pdf): Session 17: The Exponential Function, its Derivative, and its Inverse
-- [S018a_derivatives-of-other-exponential-functions.pdf](lecture_notes/S018a_derivatives-of-other-exponential-functions.pdf): Session 18: Derivatives of other Exponential Functions | videos: [1](https://www.youtube.com/watch?v=9v25gg2qJYE), [2](https://www.youtube.com/watch?v=eHJuAByQf5A)
-- [S018b_derivatives-of-other-exponential-functions.pdf](lecture_notes/S018b_derivatives-of-other-exponential-functions.pdf): Session 18: Derivatives of other Exponential Functions
-- [S018c_derivatives-of-other-exponential-functions.pdf](lecture_notes/S018c_derivatives-of-other-exponential-functions.pdf): Session 18: Derivatives of other Exponential Functions
-- [S019a_an-interesting-limit-involving-e.pdf](lecture_notes/S019a_an-interesting-limit-involving-e.pdf): Session 19: An Interesting Limit Involving e | videos: [1](https://www.youtube.com/watch?v=9v25gg2qJYE), [2](https://www.youtube.com/watch?v=eHJuAByQf5A)
-- [S019b_an-interesting-limit-involving-e.pdf](lecture_notes/S019b_an-interesting-limit-involving-e.pdf): Session 19: An Interesting Limit Involving e
-- [S020a_hyperbolic-trig-functions.pdf](lecture_notes/S020a_hyperbolic-trig-functions.pdf): Session 20: Hyperbolic Trig Functions
-- [S021a_review-for-exam-1.pdf](lecture_notes/S021a_review-for-exam-1.pdf): Session 21: Review for Exam 1 | [video](https://www.youtube.com/watch?v=eHJuAByQf5A)
-- [S021b_review-for-exam-1.pdf](lecture_notes/S021b_review-for-exam-1.pdf): Session 21: Review for Exam 1
-- [S021c_review-for-exam-1.pdf](lecture_notes/S021c_review-for-exam-1.pdf): Session 21: Review for Exam 1
-- [S021d_review-for-exam-1.pdf](lecture_notes/S021d_review-for-exam-1.pdf): Session 21: Review for Exam 1
-- [S021e_review-for-exam-1.pdf](lecture_notes/S021e_review-for-exam-1.pdf): Session 21: Review for Exam 1
-- [S021f_review-for-exam-1.pdf](lecture_notes/S021f_review-for-exam-1.pdf): Session 21: Review for Exam 1
+- [S001a_introduction-to-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0bc79e2fec50338cb7238d92a3577322_MIT18_01SCF10_Ses1a.pdf): Session 1: Introduction to Derivatives | [video](https://www.youtube.com/watch?v=7K1sB05pE0A)
+- [S001b_introduction-to-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/acf917af6fb88659fe64f36e2b7c5d57_MIT18_01SCF10_Ses1b.pdf): Session 1: Introduction to Derivatives
+- [S001c_introduction-to-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c1d53189e48dc5e363a361930a1327e1_MIT18_01SCF10_Ses1c.pdf): Session 1: Introduction to Derivatives
+- [S001d_introduction-to-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/aa7ab1728076df1db34ea18fabc4a6e1_MIT18_01SCF10_Ses1d.pdf): Session 1: Introduction to Derivatives
+- [S001e_introduction-to-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6c49ce5c395bf37d3a05012418147486_MIT18_01SCF10_Ses1e.pdf): Session 1: Introduction to Derivatives
+- [S001z-lec1ses1ex1-secants_introduction-to-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/68a59e6c2e777ee29a9236d54f779a64_lec1ses1ex1-secants.pdf): Session 1: Introduction to Derivatives
+- [S002a_examples-of-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/257391e32134d2112560ea2b15976289_MIT18_01SCF10_Ses2a.pdf): Session 2: Examples of Derivatives | [video](https://www.youtube.com/watch?v=7K1sB05pE0A)
+- [S002b_examples-of-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/647e09bf25d96528720344251aea8e8a_MIT18_01SCF10_Ses2b.pdf): Session 2: Examples of Derivatives
+- [S002c_examples-of-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a0ac1e4088a800a54a16839494fbd16e_MIT18_01SCF10_Ses2c.pdf): Session 2: Examples of Derivatives
+- [S002d_examples-of-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b7a038cf84417db9072b4ad0f36f75ba_MIT18_10SCF10_Ses2d.pdf): Session 2: Examples of Derivatives
+- [S003a_derivative-as-rate-of-change.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f8d5c2c9a0c216415d02b12d7e11dad9_MIT18_01SCF10_Ses3a.pdf): Session 3: Derivative as Rate of Change | [video](https://www.youtube.com/watch?v=ryLdyDrBfvI)
+- [S003b_derivative-as-rate-of-change.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/19fa7a24c44475621835523f84a3761b_MIT18_01SCF10_Ses3b.pdf): Session 3: Derivative as Rate of Change
+- [S003c_derivative-as-rate-of-change.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/abb7e03ceca1497311d16b409e43676e_MIT18_01SCF10_Ses3c.pdf): Session 3: Derivative as Rate of Change
+- [S003d_derivative-as-rate-of-change.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/93c761862844a9337f183e62c66d2216_MIT18_01SCF10_Ses3d.pdf): Session 3: Derivative as Rate of Change
+- [S004a_limits-and-continuity.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7055d8a331cd9aef85193146a52943b2_MIT18_01SCF10_Ses4a.pdf): Session 4: Limits and Continuity | [video](https://www.youtube.com/watch?v=ryLdyDrBfvI)
+- [S004b_limits-and-continuity.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/98249dc379f2f104980eb24a9e7a3ad8_MIT18_01SCF10_Ses4b.pdf): Session 4: Limits and Continuity
+- [S005a_discontinuity.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e9959b5c91eb8602638d940b3b20ab27_MIT18_01SCF10_Ses5a.pdf): Session 5: Discontinuity | [video](https://www.youtube.com/watch?v=ryLdyDrBfvI)
+- [S005b_discontinuity.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/cc35d28af901284e0b33360b172309b3_MIT18_01SCF10_Ses5b.pdf): Session 5: Discontinuity
+- [S005c_discontinuity.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/08d1a256abcd86ac1a25dcb1b07a3516_MIT18_01SCF10_Ses5c.pdf): Session 5: Discontinuity
+- [S005d_discontinuity.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f4318f7bf6253b00d93051b1efe6e2a0_MIT18_01SCF10_Ses5d.pdf): Session 5: Discontinuity
+- [S005e_discontinuity.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/80d39e825d96c3c4930171cb8c6e96fb_MIT18_01SCF10_Ses5e.pdf): Session 5: Discontinuity
+- [S006a_calculating-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/1a66390a6b3d7adb27621ca4b0a2c534_MIT18_01SCF10_Ses6a.pdf): Session 6: Calculating Derivatives | [video](https://www.youtube.com/watch?v=kCPVBl953eY)
+- [S006b_calculating-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/19d6ff99de1d78c9a8416717c6ef6116_MIT18_01SCF10_Ses6b.pdf): Session 6: Calculating Derivatives
+- [S007a_derivatives-of-sine-and-cosine.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/dfa14ed61544748587c83f9b46f43c28_MIT18_01SCF10_Ses7a.pdf): Session 7: Derivatives of Sine and Cosine | [video](https://www.youtube.com/watch?v=kCPVBl953eY)
+- [S007b_derivatives-of-sine-and-cosine.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/5e568f34e774d2a56b3fbc07335a5fbb_MIT18_01SCF10_Ses7b.pdf): Session 7: Derivatives of Sine and Cosine
+- [S008a_limits-of-sine-and-cosine.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fecace15f6060acc444dd977ee45abb0_MIT18_01SCF10_Ses8a.pdf): Session 8: Limits of Sine and Cosine | [video](https://www.youtube.com/watch?v=kCPVBl953eY)
+- [S008b_limits-of-sine-and-cosine.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/71f2919b73798dcb3005a14d6e9f3a02_MIT18_01SCF10_Ses8b.pdf): Session 8: Limits of Sine and Cosine
+- [S008c_limits-of-sine-and-cosine.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fbda3f72a5192d956ee948b351839f06_MIT18_01SCF10_Ses8c.pdf): Session 8: Limits of Sine and Cosine
+- [S008d_limits-of-sine-and-cosine.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/cdf3c67774773f33450ecbdc6f79d579_MIT18_01SCF10_Ses8d.pdf): Session 8: Limits of Sine and Cosine
+- [S009a_product-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b248c90cb7620c873e1781f41b217049_MIT18_01SCF10_Ses9a.pdf): Session 9: Product Rule | videos: [1](https://www.youtube.com/watch?v=kCPVBl953eY), [2](https://www.youtube.com/watch?v=4sTKcvYMNxk)
+- [S009b_product-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/371b2467a3bb3b18e1e2cb1a83091968_MIT18_01SCF10_Ses9b.pdf): Session 9: Product Rule
+- [S009c_product-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ed51540e220b70070bea62f3b383cffa_MIT18_01SCF10_Ses9c.pdf): Session 9: Product Rule
+- [S010a_quotient-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/709f6672888f18e22656ca8700218cb6_MIT18_01SCF10_Ses10a.pdf): Session 10: Quotient Rule | [video](https://www.youtube.com/watch?v=4sTKcvYMNxk)
+- [S010b_quotient-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/92a6a520aef0bfb5fd1f23265a3c3bcc_MIT18_01SCF10_Ses10b.pdf): Session 10: Quotient Rule
+- [S011a_chain-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/66ba9836b3c9e99138bc8d766d913bc5_MIT18_01SCF10_Ses11a.pdf): Session 11: Chain Rule | [video](https://www.youtube.com/watch?v=4sTKcvYMNxk)
+- [S011b_chain-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/cbb37b9d5d7083c3e48b9db01e32fb8c_MIT18_01SCF10_Ses11b.pdf): Session 11: Chain Rule
+- [S012a_higher-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/bb1039861d7b28d75e6acbedf497639c_MIT18_01SCF10_Ses12a.pdf): Session 12: Higher Derivatives | [video](https://www.youtube.com/watch?v=4sTKcvYMNxk)
+- [S012b_higher-derivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/5c9581961d0f94feac9253771dd94547_MIT18_01SCF10_Ses12b.pdf): Session 12: Higher Derivatives
+- [S013a_implicit-differentiation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c87d369196899c8a3171084e513c4c21_MIT18_01SCF10_Ses13a.pdf): Session 13: Implicit Differentiation | [video](https://www.youtube.com/watch?v=5q_3FDOkVRQ)
+- [S013b_implicit-differentiation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/07738b62c007872f31bcfdf108ad1905_MIT18_01SCF10_Ses13b.pdf): Session 13: Implicit Differentiation
+- [S014a_examples-of-implicit-differentiation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/91b3ae8164bac6db7150dd155f5a357f_MIT18_01SCF10_Ses14a.pdf): Session 14: Examples of Implicit Differentiation | [video](https://www.youtube.com/watch?v=5q_3FDOkVRQ)
+- [S014b_examples-of-implicit-differentiation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6a8991fa97657dced41133ec8c9e4f4d_MIT18_01SCF10_Ses14b.pdf): Session 14: Examples of Implicit Differentiation
+- [S014c_examples-of-implicit-differentiation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/5c1f8c77b588b193087f1a59dab495d8_MIT18_01SCF10_Ses14c.pdf): Session 14: Examples of Implicit Differentiation
+- [S015a_implicit-differentiation-and-inverse-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/157e1a358da2e7815736937bf75b8942_MIT18_01SCF10_Ses15a.pdf): Session 15: Implicit Differentiation and Inverse Functions | [video](https://www.youtube.com/watch?v=5q_3FDOkVRQ)
+- [S015b_implicit-differentiation-and-inverse-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/37028101f134cc6e0e41572fdc6735d8_MIT18_01SCF10_Ses15b.pdf): Session 15: Implicit Differentiation and Inverse Functions
+- [S015c_implicit-differentiation-and-inverse-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/857933bc947b1ed184c79a5710fc86bc_MIT18_01SCF10_Ses15c.pdf): Session 15: Implicit Differentiation and Inverse Functions
+- [S016a_the-derivative-of-a-x.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b24b2d455e45059be6ba7e2efb4d6529_MIT18_01SCF10_Ses16a.pdf): Session 16: The Derivative of a^x | [video](https://www.youtube.com/watch?v=9v25gg2qJYE)
+- [S016b_the-derivative-of-a-x.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/2a31431f4430eb4b9e378d92d97447d9_MIT18_01SCF10_Ses16b.pdf): Session 16: The Derivative of a^x
+- [S016c_the-derivative-of-a-x.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a7688da9695183646e4394677c3a6022_MIT18_01SCF10_Ses16c.pdf): Session 16: The Derivative of a^x
+- [S016d_the-derivative-of-a-x.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8a4568c53334a525e3607584816aa460_MIT18_01SCF10_Ses16d.pdf): Session 16: The Derivative of a^x
+- [S017a_the-exponential-function-its-derivative-and-its-inverse.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e53328426f67383390674849ae3d670b_MIT18_01SCF10_Ses17a.pdf): Session 17: The Exponential Function, its Derivative, and its Inverse | [video](https://www.youtube.com/watch?v=9v25gg2qJYE)
+- [S017b_the-exponential-function-its-derivative-and-its-inverse.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b946981e19f754ed2ab590cb7f9253c8_MIT18_01SCF10_Ses17b.pdf): Session 17: The Exponential Function, its Derivative, and its Inverse
+- [S017c_the-exponential-function-its-derivative-and-its-inverse.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/defa7c815e8c8471c6ddd99a9d0d730a_MIT18_01SCF10_Ses17c.pdf): Session 17: The Exponential Function, its Derivative, and its Inverse
+- [S017d_the-exponential-function-its-derivative-and-its-inverse.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/61aaf938aa0da3a7c2a975deebd5bbf4_MIT18_01SCF10_Ses17d.pdf): Session 17: The Exponential Function, its Derivative, and its Inverse
+- [S018a_derivatives-of-other-exponential-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/149902aa1b5fcaed5a058e1d318efa58_MIT18_01SCF10_Ses18a.pdf): Session 18: Derivatives of other Exponential Functions | videos: [1](https://www.youtube.com/watch?v=9v25gg2qJYE), [2](https://www.youtube.com/watch?v=eHJuAByQf5A)
+- [S018b_derivatives-of-other-exponential-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/baa49a75f1de7ff0c08ffd56428799b9_MIT18_01SCF10_Ses18b.pdf): Session 18: Derivatives of other Exponential Functions
+- [S018c_derivatives-of-other-exponential-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/daed1696ddda614b210b8c363bb749e4_MIT18_01SCF10_Ses18c.pdf): Session 18: Derivatives of other Exponential Functions
+- [S019a_an-interesting-limit-involving-e.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/42da488e60554db54095585c536d5da9_MIT18_01SCF10_Ses19a.pdf): Session 19: An Interesting Limit Involving e | videos: [1](https://www.youtube.com/watch?v=9v25gg2qJYE), [2](https://www.youtube.com/watch?v=eHJuAByQf5A)
+- [S019b_an-interesting-limit-involving-e.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/3bc168e26c9ad1586dc820ef1b83c183_MIT18_01SCF10_Ses19b.pdf): Session 19: An Interesting Limit Involving e
+- [S020a_hyperbolic-trig-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ce3200a4eb0a928bf282ed6bb833ae27_MIT18_01SCF10_Ses20a.pdf): Session 20: Hyperbolic Trig Functions
+- [S021a_review-for-exam-1.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/22a520d8a1c315ad85c036d88678c826_MIT18_01SCF10_Ses21a.pdf): Session 21: Review for Exam 1 | [video](https://www.youtube.com/watch?v=eHJuAByQf5A)
+- [S021b_review-for-exam-1.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b7022027c48d7c3aaa510f9f3d0f58ea_MIT18_01SCF10_Ses21b.pdf): Session 21: Review for Exam 1
+- [S021c_review-for-exam-1.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f8e05f6f6d7f75b54b6d990eaa667901_MIT18_01SCF10_Ses21c.pdf): Session 21: Review for Exam 1
+- [S021d_review-for-exam-1.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/00aa4665e0584facf6ec2efc2a4dd83e_MIT18_01SCF10_Ses21d.pdf): Session 21: Review for Exam 1
+- [S021e_review-for-exam-1.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0c0c54310e8d6578fb46bb2453b6b3b0_MIT18_01SCF10_Ses21e.pdf): Session 21: Review for Exam 1
+- [S021f_review-for-exam-1.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/063490be6ab8c2d6367d57dfedb3afe5_MIT18_01SCF10_Ses21f.pdf): Session 21: Review for Exam 1
 
 **2. Applications of Differentiation**
 
-- [S023a_linear-approximation.pdf](lecture_notes/S023a_linear-approximation.pdf): Session 23: Linear Approximation | [video](https://www.youtube.com/watch?v=BSAA0akmPEU)
-- [S023b_linear-approximation.pdf](lecture_notes/S023b_linear-approximation.pdf): Session 23: Linear Approximation
-- [S023c_linear-approximation.pdf](lecture_notes/S023c_linear-approximation.pdf): Session 23: Linear Approximation
-- [S023d_linear-approximation.pdf](lecture_notes/S023d_linear-approximation.pdf): Session 23: Linear Approximation
-- [S023e_linear-approximation.pdf](lecture_notes/S023e_linear-approximation.pdf): Session 23: Linear Approximation
-- [S024a_examples-of-linear-approximation.pdf](lecture_notes/S024a_examples-of-linear-approximation.pdf): Session 24: Examples of Linear Approximation | videos: [1](https://www.youtube.com/watch?v=BSAA0akmPEU), [2](https://www.youtube.com/watch?v=eRCN3daFCmU)
-- [S024b_examples-of-linear-approximation.pdf](lecture_notes/S024b_examples-of-linear-approximation.pdf): Session 24: Examples of Linear Approximation
-- [S024c_examples-of-linear-approximation.pdf](lecture_notes/S024c_examples-of-linear-approximation.pdf): Session 24: Examples of Linear Approximation
-- [S024d_examples-of-linear-approximation.pdf](lecture_notes/S024d_examples-of-linear-approximation.pdf): Session 24: Examples of Linear Approximation
-- [S024e_examples-of-linear-approximation.pdf](lecture_notes/S024e_examples-of-linear-approximation.pdf): Session 24: Examples of Linear Approximation
-- [S024z-lec9ses2ex1-linearprod_examples-of-linear-approximation.pdf](lecture_notes/S024z-lec9ses2ex1-linearprod_examples-of-linear-approximation.pdf): Session 24: Examples of Linear Approximation
-- [S025a_introduction-to-quadratic-approximation.pdf](lecture_notes/S025a_introduction-to-quadratic-approximation.pdf): Session 25: Introduction to Quadratic Approximation | videos: [1](https://www.youtube.com/watch?v=BSAA0akmPEU), [2](https://www.youtube.com/watch?v=eRCN3daFCmU)
-- [S025b_introduction-to-quadratic-approximation.pdf](lecture_notes/S025b_introduction-to-quadratic-approximation.pdf): Session 25: Introduction to Quadratic Approximation
-- [S025c_introduction-to-quadratic-approximation.pdf](lecture_notes/S025c_introduction-to-quadratic-approximation.pdf): Session 25: Introduction to Quadratic Approximation
-- [S026a_using-quadratic-approximations.pdf](lecture_notes/S026a_using-quadratic-approximations.pdf): Session 26: Using Quadratic Approximations | [video](https://www.youtube.com/watch?v=eRCN3daFCmU)
-- [S026b_using-quadratic-approximations.pdf](lecture_notes/S026b_using-quadratic-approximations.pdf): Session 26: Using Quadratic Approximations
-- [S026c_using-quadratic-approximations.pdf](lecture_notes/S026c_using-quadratic-approximations.pdf): Session 26: Using Quadratic Approximations
-- [S026d_using-quadratic-approximations.pdf](lecture_notes/S026d_using-quadratic-approximations.pdf): Session 26: Using Quadratic Approximations
-- [S027a_sketching-graphs-i-polynomials-and-rational-functions.pdf](lecture_notes/S027a_sketching-graphs-i-polynomials-and-rational-functions.pdf): Session 27: Sketching Graphs I - Polynomials and Rational Functions | videos: [1](https://www.youtube.com/watch?v=eRCN3daFCmU), [2](https://www.youtube.com/watch?v=twzGBqPeW0M)
-- [S027b_sketching-graphs-i-polynomials-and-rational-functions.pdf](lecture_notes/S027b_sketching-graphs-i-polynomials-and-rational-functions.pdf): Session 27: Sketching Graphs I - Polynomials and Rational Functions
-- [S027c_sketching-graphs-i-polynomials-and-rational-functions.pdf](lecture_notes/S027c_sketching-graphs-i-polynomials-and-rational-functions.pdf): Session 27: Sketching Graphs I - Polynomials and Rational Functions
-- [S028a_sketching-graphs-ii-general-strategies.pdf](lecture_notes/S028a_sketching-graphs-ii-general-strategies.pdf): Session 28: Sketching Graphs II - General Strategies | [video](https://www.youtube.com/watch?v=twzGBqPeW0M)
-- [S028b_sketching-graphs-ii-general-strategies.pdf](lecture_notes/S028b_sketching-graphs-ii-general-strategies.pdf): Session 28: Sketching Graphs II - General Strategies
-- [S029a_optimization-problems.pdf](lecture_notes/S029a_optimization-problems.pdf): Session 29: Optimization Problems | videos: [1](https://www.youtube.com/watch?v=twzGBqPeW0M), [2](https://www.youtube.com/watch?v=YN7k_bXXggY)
-- [S029b_optimization-problems.pdf](lecture_notes/S029b_optimization-problems.pdf): Session 29: Optimization Problems
-- [S030a_optimization-problems-ii.pdf](lecture_notes/S030a_optimization-problems-ii.pdf): Session 30: Optimization Problems II | [video](https://www.youtube.com/watch?v=YN7k_bXXggY)
-- [S030b_optimization-problems-ii.pdf](lecture_notes/S030b_optimization-problems-ii.pdf): Session 30: Optimization Problems II
-- [S031a_related-rates.pdf](lecture_notes/S031a_related-rates.pdf): Session 31: Related Rates | videos: [1](https://www.youtube.com/watch?v=YN7k_bXXggY), [2](https://www.youtube.com/watch?v=sRIDVAcoG5A)
-- [S031b_related-rates.pdf](lecture_notes/S031b_related-rates.pdf): Session 31: Related Rates
-- [S031c_related-rates.pdf](lecture_notes/S031c_related-rates.pdf): Session 31: Related Rates
-- [S032a_ring-on-a-string.pdf](lecture_notes/S032a_ring-on-a-string.pdf): Session 32: Ring on a String | [video](https://www.youtube.com/watch?v=sRIDVAcoG5A)
-- [S033a_newtons-method.pdf](lecture_notes/S033a_newtons-method.pdf): Session 33: Newton's Method | videos: [1](https://www.youtube.com/watch?v=sRIDVAcoG5A), [2](https://www.youtube.com/watch?v=4Q37iOyBq44)
-- [S033b_newtons-method.pdf](lecture_notes/S033b_newtons-method.pdf): Session 33: Newton's Method
-- [S033c_newtons-method.pdf](lecture_notes/S033c_newtons-method.pdf): Session 33: Newton's Method
-- [S034a_introduction-to-the-mean-value-theorem.pdf](lecture_notes/S034a_introduction-to-the-mean-value-theorem.pdf): Session 34: Introduction to the Mean Value Theorem | [video](https://www.youtube.com/watch?v=4Q37iOyBq44)
-- [S034b_introduction-to-the-mean-value-theorem.pdf](lecture_notes/S034b_introduction-to-the-mean-value-theorem.pdf): Session 34: Introduction to the Mean Value Theorem
-- [S035a_using-the-mean-value-theorem.pdf](lecture_notes/S035a_using-the-mean-value-theorem.pdf): Session 35: Using the Mean Value Theorem | [video](https://www.youtube.com/watch?v=4Q37iOyBq44)
-- [S035b_using-the-mean-value-theorem.pdf](lecture_notes/S035b_using-the-mean-value-theorem.pdf): Session 35: Using the Mean Value Theorem
-- [S036a_differentials.pdf](lecture_notes/S036a_differentials.pdf): Session 36: Differentials | [video](https://www.youtube.com/watch?v=-MI0b4h3rS0)
-- [S036b_differentials.pdf](lecture_notes/S036b_differentials.pdf): Session 36: Differentials
-- [S037a_antiderivatives.pdf](lecture_notes/S037a_antiderivatives.pdf): Session 37: Antiderivatives | [video](https://www.youtube.com/watch?v=-MI0b4h3rS0)
-- [S037b_antiderivatives.pdf](lecture_notes/S037b_antiderivatives.pdf): Session 37: Antiderivatives
-- [S037c_antiderivatives.pdf](lecture_notes/S037c_antiderivatives.pdf): Session 37: Antiderivatives
-- [S037d_antiderivatives.pdf](lecture_notes/S037d_antiderivatives.pdf): Session 37: Antiderivatives
-- [S038a_integration-by-substitution.pdf](lecture_notes/S038a_integration-by-substitution.pdf): Session 38: Integration by Substitution | [video](https://www.youtube.com/watch?v=-MI0b4h3rS0)
-- [S038b_integration-by-substitution.pdf](lecture_notes/S038b_integration-by-substitution.pdf): Session 38: Integration by Substitution
-- [S038c_integration-by-substitution.pdf](lecture_notes/S038c_integration-by-substitution.pdf): Session 38: Integration by Substitution
-- [S039a_introduction-to-differential-equations.pdf](lecture_notes/S039a_introduction-to-differential-equations.pdf): Session 39: Introduction to Differential Equations | [video](https://www.youtube.com/watch?v=60VGKnYBpbg)
-- [S039b_introduction-to-differential-equations.pdf](lecture_notes/S039b_introduction-to-differential-equations.pdf): Session 39: Introduction to Differential Equations
-- [S040a_separation-of-variables.pdf](lecture_notes/S040a_separation-of-variables.pdf): Session 40: Separation of Variables | [video](https://www.youtube.com/watch?v=60VGKnYBpbg)
-- [S040b_separation-of-variables.pdf](lecture_notes/S040b_separation-of-variables.pdf): Session 40: Separation of Variables
-- [S040c_separation-of-variables.pdf](lecture_notes/S040c_separation-of-variables.pdf): Session 40: Separation of Variables
-- [S041a_review-for-exam-2.pdf](lecture_notes/S041a_review-for-exam-2.pdf): Session 41: Review for Exam 2 | [video](https://www.youtube.com/watch?v=60VGKnYBpbg)
+- [S023a_linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/78d786626df9cf7f8b65c35f2b820428_MIT18_01SCF10_Ses23a.pdf): Session 23: Linear Approximation | [video](https://www.youtube.com/watch?v=BSAA0akmPEU)
+- [S023b_linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f905b08a7e491fa0ea0c5f00cebbbe23_MIT18_01SCF10_Ses23b.pdf): Session 23: Linear Approximation
+- [S023c_linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/94a15969d6c72a07f8966fb2e594661d_MIT18_01SCF10_Ses23c.pdf): Session 23: Linear Approximation
+- [S023d_linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/5b82e4d8781ce4a188cc5a88e2cf4c07_MIT18_01SCF10_Ses23d.pdf): Session 23: Linear Approximation
+- [S023e_linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/29f7e8b35ecc89da1c7b8c2b6e7e9220_MIT18_01SCF10_Ses23e.pdf): Session 23: Linear Approximation
+- [S024a_examples-of-linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b13a0fb3e9f3900baf89e2d3649337a8_MIT18_01SCF10_Ses24a.pdf): Session 24: Examples of Linear Approximation | videos: [1](https://www.youtube.com/watch?v=BSAA0akmPEU), [2](https://www.youtube.com/watch?v=eRCN3daFCmU)
+- [S024b_examples-of-linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/16389f86913ebbf492574dcd44ff9b49_MIT18_01SCF10_Ses24b.pdf): Session 24: Examples of Linear Approximation
+- [S024c_examples-of-linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/3f38b2174b00184eca25eedef1c6b17f_MIT18_01SCF10_Ses24c.pdf): Session 24: Examples of Linear Approximation
+- [S024d_examples-of-linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/016abeae7a6e2c220798361d6105dae7_MIT18_01SCF10_Ses24d.pdf): Session 24: Examples of Linear Approximation
+- [S024e_examples-of-linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6bfd76aaf26c1e40c41419010dfba1ff_MIT18_01SCF10_Ses24e.pdf): Session 24: Examples of Linear Approximation
+- [S024z-lec9ses2ex1-linearprod_examples-of-linear-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f9559e0393ec511dd94023a5ea8b3aad_lec9ses2ex1-linearprod.pdf): Session 24: Examples of Linear Approximation
+- [S025a_introduction-to-quadratic-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/892f317b64473e44f6be224eb957afc2_MIT18_01SCF10_Ses25a.pdf): Session 25: Introduction to Quadratic Approximation | videos: [1](https://www.youtube.com/watch?v=BSAA0akmPEU), [2](https://www.youtube.com/watch?v=eRCN3daFCmU)
+- [S025b_introduction-to-quadratic-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7e7cd7ea5dacc66997a9f15d1d6cb762_MIT18_01SCF10_Ses25b.pdf): Session 25: Introduction to Quadratic Approximation
+- [S025c_introduction-to-quadratic-approximation.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a5740d033bd09700415bb0589d0c5bff_MIT18_01SCF10_Ses25c.pdf): Session 25: Introduction to Quadratic Approximation
+- [S026a_using-quadratic-approximations.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/9234711fa8f7df3d42d59fc652f0885f_MIT18_01SCF10_Ses26a.pdf): Session 26: Using Quadratic Approximations | [video](https://www.youtube.com/watch?v=eRCN3daFCmU)
+- [S026b_using-quadratic-approximations.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a0e3b6d954bd96583f87daf355323163_MIT18_01SCF10_Ses26b.pdf): Session 26: Using Quadratic Approximations
+- [S026c_using-quadratic-approximations.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/5ea09bd950f5eb4b2d95f9e1fd64457f_MIT18_01SCF10_Ses26c.pdf): Session 26: Using Quadratic Approximations
+- [S026d_using-quadratic-approximations.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fcd55cdf0ee838cc318322e3a21c2330_MIT18_01SCF10_Ses26d.pdf): Session 26: Using Quadratic Approximations
+- [S027a_sketching-graphs-i-polynomials-and-rational-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/17daff6a263174dfa0a14b73a4d36d91_MIT18_01SCF10_Ses27a.pdf): Session 27: Sketching Graphs I - Polynomials and Rational Functions | videos: [1](https://www.youtube.com/watch?v=eRCN3daFCmU), [2](https://www.youtube.com/watch?v=twzGBqPeW0M)
+- [S027b_sketching-graphs-i-polynomials-and-rational-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e30fefcc2e2529651ee6eebc8d7f664a_MIT18_01SCF10_Ses27b.pdf): Session 27: Sketching Graphs I - Polynomials and Rational Functions
+- [S027c_sketching-graphs-i-polynomials-and-rational-functions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/aa735916c7f7fcc1fa45ec8592c2085a_MIT18_01SCF10_Ses27c.pdf): Session 27: Sketching Graphs I - Polynomials and Rational Functions
+- [S028a_sketching-graphs-ii-general-strategies.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/04248907c72e201f7e6441e43127d34f_MIT18_01SCF10_Ses28a.pdf): Session 28: Sketching Graphs II - General Strategies | [video](https://www.youtube.com/watch?v=twzGBqPeW0M)
+- [S028b_sketching-graphs-ii-general-strategies.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a50461c0ed97fe386150e8319ddfd1c0_MIT18_01SCF10_Ses28b.pdf): Session 28: Sketching Graphs II - General Strategies
+- [S029a_optimization-problems.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/9184c0c66b24143e4e47b3e99a30159c_MIT18_01SCF10_Ses29a.pdf): Session 29: Optimization Problems | videos: [1](https://www.youtube.com/watch?v=twzGBqPeW0M), [2](https://www.youtube.com/watch?v=YN7k_bXXggY)
+- [S029b_optimization-problems.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/43ed0c4b807a389f90c49f7c1af7d891_MIT18_01SCF10_Ses29b.pdf): Session 29: Optimization Problems
+- [S030a_optimization-problems-ii.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/cfe6429026ae441c61a097904ccda0cb_MIT18_01SCF10_Ses30a.pdf): Session 30: Optimization Problems II | [video](https://www.youtube.com/watch?v=YN7k_bXXggY)
+- [S030b_optimization-problems-ii.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/5c86686d3f87ef22bbe95b764078d3c0_MIT18_01SCF10_Ses30b.pdf): Session 30: Optimization Problems II
+- [S031a_related-rates.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/456b7e5103bc532bc70e493a81aa2be9_MIT18_01SCF10_Ses31a.pdf): Session 31: Related Rates | videos: [1](https://www.youtube.com/watch?v=YN7k_bXXggY), [2](https://www.youtube.com/watch?v=sRIDVAcoG5A)
+- [S031b_related-rates.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e56891a3f0660f93860acb5828226adc_MIT18_01SCF10_Ses31b.pdf): Session 31: Related Rates
+- [S031c_related-rates.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e5d68397cdc831a1f69d1ffd8970ddc9_MIT18_01SCF10_Ses31c.pdf): Session 31: Related Rates
+- [S032a_ring-on-a-string.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/80f8e2c7e7bccc45cf767e5b917331e7_MIT18_01SCF10_Ses32a.pdf): Session 32: Ring on a String | [video](https://www.youtube.com/watch?v=sRIDVAcoG5A)
+- [S033a_newtons-method.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/40bc34f4471c7c813910d7e006b28919_MIT18_01SCF10_Ses33a.pdf): Session 33: Newton's Method | videos: [1](https://www.youtube.com/watch?v=sRIDVAcoG5A), [2](https://www.youtube.com/watch?v=4Q37iOyBq44)
+- [S033b_newtons-method.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c9317592db3623094a918cff09f3887f_MIT18_01SCF10_Ses33b.pdf): Session 33: Newton's Method
+- [S033c_newtons-method.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d424c9a8f0fc24e28d42206a1fd63df1_MIT18_01SCF10_Ses33c.pdf): Session 33: Newton's Method
+- [S034a_introduction-to-the-mean-value-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e880603ec136cc8ebaa68c7d72c22024_MIT18_01SCF10_Ses34a.pdf): Session 34: Introduction to the Mean Value Theorem | [video](https://www.youtube.com/watch?v=4Q37iOyBq44)
+- [S034b_introduction-to-the-mean-value-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/70b03126d02cdf5b87bc59e6e515bc73_MIT18_01SCF10_Ses34b.pdf): Session 34: Introduction to the Mean Value Theorem
+- [S035a_using-the-mean-value-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/3fd61ef9eab29205d39ec29fce90c3c4_MIT18_01SCF10_Ses35a.pdf): Session 35: Using the Mean Value Theorem | [video](https://www.youtube.com/watch?v=4Q37iOyBq44)
+- [S035b_using-the-mean-value-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d564cd7fe40fca45b09ebf3e11fbe08c_MIT18_01SCF10_Ses35b.pdf): Session 35: Using the Mean Value Theorem
+- [S036a_differentials.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/162fa987acc7efd7ca8b3e96c6ab5177_MIT18_01SCF10_Ses36a.pdf): Session 36: Differentials | [video](https://www.youtube.com/watch?v=-MI0b4h3rS0)
+- [S036b_differentials.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/2183e76e7202ac968f33d96f81f790d7_MIT18_01SCF10_Ses36b.pdf): Session 36: Differentials
+- [S037a_antiderivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/77e900e36bf3abd851fabbb1dd816c09_MIT18_01SCF10_Ses37a.pdf): Session 37: Antiderivatives | [video](https://www.youtube.com/watch?v=-MI0b4h3rS0)
+- [S037b_antiderivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/896ae83f82508f16467553c0a7530a2b_MIT18_01SCF10_Ses37b.pdf): Session 37: Antiderivatives
+- [S037c_antiderivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/4cc131a648a70191a09bfccaa8228723_MIT18_01SCF10_Ses37c.pdf): Session 37: Antiderivatives
+- [S037d_antiderivatives.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/56d2c2c3f631bd9c3aa56fefaeb2ac21_MIT18_01SCF10_Ses37d.pdf): Session 37: Antiderivatives
+- [S038a_integration-by-substitution.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/4ae5ff13fdcb547a5b8e184f69f83043_MIT18_01SCF10_Ses38a.pdf): Session 38: Integration by Substitution | [video](https://www.youtube.com/watch?v=-MI0b4h3rS0)
+- [S038b_integration-by-substitution.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/9b87200113a867e6c8b22b35b75259f4_MIT18_01SCF10_Ses38b.pdf): Session 38: Integration by Substitution
+- [S038c_integration-by-substitution.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/308cc1bbff50912cdeb1f290f3754459_MIT18_01SCF10_Ses38c.pdf): Session 38: Integration by Substitution
+- [S039a_introduction-to-differential-equations.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/10a90cf559c88b77a41d299a9cb89572_MIT18_01SCF10_Ses39a.pdf): Session 39: Introduction to Differential Equations | [video](https://www.youtube.com/watch?v=60VGKnYBpbg)
+- [S039b_introduction-to-differential-equations.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fc34d35fa0bf21a563d81469f2ab324c_MIT18_01SCF10_Ses39b.pdf): Session 39: Introduction to Differential Equations
+- [S040a_separation-of-variables.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/731ad129eaae3c0210b0d3b71033bd57_MIT18_01SCF10_Ses40a.pdf): Session 40: Separation of Variables | [video](https://www.youtube.com/watch?v=60VGKnYBpbg)
+- [S040b_separation-of-variables.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/cc8935567e20312a6879f532b8e19f30_MIT18_01SCF10_Ses40b.pdf): Session 40: Separation of Variables
+- [S040c_separation-of-variables.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fdad60c63032773eb98832f8b2b6e177_MIT18_01SCF10_Ses40c.pdf): Session 40: Separation of Variables
+- [S041a_review-for-exam-2.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e90f948a7163116b10b8f9a6c09fbf2e_MIT18_01SCF10_Ses41a.pdf): Session 41: Review for Exam 2 | [video](https://www.youtube.com/watch?v=60VGKnYBpbg)
 
 **3. The Definite Integral and its Applications**
 
-- [S043a_definite-integrals.pdf](lecture_notes/S043a_definite-integrals.pdf): Session 43: Definite Integrals | [video](https://www.youtube.com/watch?v=hjZhPczMkL4)
-- [S043b_definite-integrals.pdf](lecture_notes/S043b_definite-integrals.pdf): Session 43: Definite Integrals
-- [S044a_adding-areas-of-rectangles.pdf](lecture_notes/S044a_adding-areas-of-rectangles.pdf): Session 44: Adding Areas of Rectangles | [video](https://www.youtube.com/watch?v=hjZhPczMkL4)
-- [S044b_adding-areas-of-rectangles.pdf](lecture_notes/S044b_adding-areas-of-rectangles.pdf): Session 44: Adding Areas of Rectangles
-- [S045a_some-easy-integrals.pdf](lecture_notes/S045a_some-easy-integrals.pdf): Session 45: Some Easy Integrals | [video](https://www.youtube.com/watch?v=hjZhPczMkL4)
-- [S046a_riemann-sums.pdf](lecture_notes/S046a_riemann-sums.pdf): Session 46: Riemann Sums | [video](https://www.youtube.com/watch?v=hjZhPczMkL4)
-- [S046b_riemann-sums.pdf](lecture_notes/S046b_riemann-sums.pdf): Session 46: Riemann Sums
-- [S046c_riemann-sums.pdf](lecture_notes/S046c_riemann-sums.pdf): Session 46: Riemann Sums
-- [S047a_introduction-of-the-fundamental-theorem-of-calculus.pdf](lecture_notes/S047a_introduction-of-the-fundamental-theorem-of-calculus.pdf): Session 47: Introduction of the Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=1RLctDS2hUQ)
-- [S047b_introduction-of-the-fundamental-theorem-of-calculus.pdf](lecture_notes/S047b_introduction-of-the-fundamental-theorem-of-calculus.pdf): Session 47: Introduction of the Fundamental Theorem of Calculus
-- [S048a_the-fundamental-theorem-of-calculus.pdf](lecture_notes/S048a_the-fundamental-theorem-of-calculus.pdf): Session 48: The Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=1RLctDS2hUQ)
-- [S048b_the-fundamental-theorem-of-calculus.pdf](lecture_notes/S048b_the-fundamental-theorem-of-calculus.pdf): Session 48: The Fundamental Theorem of Calculus
-- [S048c_the-fundamental-theorem-of-calculus.pdf](lecture_notes/S048c_the-fundamental-theorem-of-calculus.pdf): Session 48: The Fundamental Theorem of Calculus
-- [S049a_applications-of-the-fundamental-theorem-of-calculus.pdf](lecture_notes/S049a_applications-of-the-fundamental-theorem-of-calculus.pdf): Session 49: Applications of the Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=1RLctDS2hUQ)
-- [S049b_applications-of-the-fundamental-theorem-of-calculus.pdf](lecture_notes/S049b_applications-of-the-fundamental-theorem-of-calculus.pdf): Session 49: Applications of the Fundamental Theorem of Calculus
-- [S049c_applications-of-the-fundamental-theorem-of-calculus.pdf](lecture_notes/S049c_applications-of-the-fundamental-theorem-of-calculus.pdf): Session 49: Applications of the Fundamental Theorem of Calculus
-- [S050a_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf](lecture_notes/S050a_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf): Session 50: Combining the Fundamental Theorem and the Mean Value Theorem | [video](https://www.youtube.com/watch?v=Pd2xP5zDsRw)
-- [S050b_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf](lecture_notes/S050b_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf): Session 50: Combining the Fundamental Theorem and the Mean Value Theorem
-- [S050c_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf](lecture_notes/S050c_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf): Session 50: Combining the Fundamental Theorem and the Mean Value Theorem
-- [S051a_the-second-fundamental-theorem-of-calculus.pdf](lecture_notes/S051a_the-second-fundamental-theorem-of-calculus.pdf): Session 51: The Second Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=Pd2xP5zDsRw)
-- [S051b_the-second-fundamental-theorem-of-calculus.pdf](lecture_notes/S051b_the-second-fundamental-theorem-of-calculus.pdf): Session 51: The Second Fundamental Theorem of Calculus
-- [S052a_proving-the-fundamental-theorem-of-calculus.pdf](lecture_notes/S052a_proving-the-fundamental-theorem-of-calculus.pdf): Session 52: Proving the Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=Pd2xP5zDsRw)
-- [S052b_proving-the-fundamental-theorem-of-calculus.pdf](lecture_notes/S052b_proving-the-fundamental-theorem-of-calculus.pdf): Session 52: Proving the Fundamental Theorem of Calculus
-- [S053a_new-functions-from-old.pdf](lecture_notes/S053a_new-functions-from-old.pdf): Session 53: New Functions From Old | [video](https://www.youtube.com/watch?v=Pd2xP5zDsRw)
-- [S053b_new-functions-from-old.pdf](lecture_notes/S053b_new-functions-from-old.pdf): Session 53: New Functions From Old
-- [S054a_the-second-fundamental-theorem-and-ln-x.pdf](lecture_notes/S054a_the-second-fundamental-theorem-and-ln-x.pdf): Session 54: The Second Fundamental Theorem and ln(x) | [video](https://www.youtube.com/watch?v=_JXPe2J069c)
-- [S054b_the-second-fundamental-theorem-and-ln-x.pdf](lecture_notes/S054b_the-second-fundamental-theorem-and-ln-x.pdf): Session 54: The Second Fundamental Theorem and ln(x)
-- [S055a_creating-new-functions-using-the-second-fundamental-theorem.pdf](lecture_notes/S055a_creating-new-functions-using-the-second-fundamental-theorem.pdf): Session 55: Creating New Functions Using the Second Fundamental Theorem | [video](https://www.youtube.com/watch?v=_JXPe2J069c)
-- [S055b_creating-new-functions-using-the-second-fundamental-theorem.pdf](lecture_notes/S055b_creating-new-functions-using-the-second-fundamental-theorem.pdf): Session 55: Creating New Functions Using the Second Fundamental Theorem
-- [S056a_geometric-interpretation-of-definite-integrals.pdf](lecture_notes/S056a_geometric-interpretation-of-definite-integrals.pdf): Session 56: Geometric Interpretation of Definite Integrals | [video](https://www.youtube.com/watch?v=_JXPe2J069c)
-- [S056b_geometric-interpretation-of-definite-integrals.pdf](lecture_notes/S056b_geometric-interpretation-of-definite-integrals.pdf): Session 56: Geometric Interpretation of Definite Integrals
-- [S057a_how-to-calculate-volumes.pdf](lecture_notes/S057a_how-to-calculate-volumes.pdf): Session 57: How to Calculate Volumes | [video](https://www.youtube.com/watch?v=ShGBRUx2ub8)
-- [S057b_how-to-calculate-volumes.pdf](lecture_notes/S057b_how-to-calculate-volumes.pdf): Session 57: How to Calculate Volumes
-- [S058a_volume-of-a-sphere-revolving-about-x-axis.pdf](lecture_notes/S058a_volume-of-a-sphere-revolving-about-x-axis.pdf): Session 58: Volume of a Sphere, Revolving About x-axis | [video](https://www.youtube.com/watch?v=ShGBRUx2ub8)
-- [S059a_volume-of-a-parabaloid-revolving-about-y-axis.pdf](lecture_notes/S059a_volume-of-a-parabaloid-revolving-about-y-axis.pdf): Session 59: Volume of a Parabaloid, Revolving About y-axis | [video](https://www.youtube.com/watch?v=ShGBRUx2ub8)
-- [S059b_volume-of-a-parabaloid-revolving-about-y-axis.pdf](lecture_notes/S059b_volume-of-a-parabaloid-revolving-about-y-axis.pdf): Session 59: Volume of a Parabaloid, Revolving About y-axis
-- [S060a_integrals-and-averages.pdf](lecture_notes/S060a_integrals-and-averages.pdf): Session 60: Integrals and Averages | [video](https://www.youtube.com/watch?v=R9a_NHXrBcg)
-- [S060b_integrals-and-averages.pdf](lecture_notes/S060b_integrals-and-averages.pdf): Session 60: Integrals and Averages
-- [S060c_integrals-and-averages.pdf](lecture_notes/S060c_integrals-and-averages.pdf): Session 60: Integrals and Averages
-- [S061a_integrals-and-weighted-averages.pdf](lecture_notes/S061a_integrals-and-weighted-averages.pdf): Session 61: Integrals and Weighted Averages | videos: [1](https://www.youtube.com/watch?v=R9a_NHXrBcg), [2](https://www.youtube.com/watch?v=ShGBRUx2ub8)
-- [S061b_integrals-and-weighted-averages.pdf](lecture_notes/S061b_integrals-and-weighted-averages.pdf): Session 61: Integrals and Weighted Averages
-- [S061c_integrals-and-weighted-averages.pdf](lecture_notes/S061c_integrals-and-weighted-averages.pdf): Session 61: Integrals and Weighted Averages
-- [S062a_integrals-and-probability.pdf](lecture_notes/S062a_integrals-and-probability.pdf): Session 62: Integrals and Probability | videos: [1](https://www.youtube.com/watch?v=R9a_NHXrBcg), [2](https://www.youtube.com/watch?v=jBkXbAgMj6s)
-- [S062b_integrals-and-probability.pdf](lecture_notes/S062b_integrals-and-probability.pdf): Session 62: Integrals and Probability
-- [S062c_integrals-and-probability.pdf](lecture_notes/S062c_integrals-and-probability.pdf): Session 62: Integrals and Probability
-- [S062d_integrals-and-probability.pdf](lecture_notes/S062d_integrals-and-probability.pdf): Session 62: Integrals and Probability
-- [S063a_numerical-integration.pdf](lecture_notes/S063a_numerical-integration.pdf): Session 63: Numerical Integration | [video](https://www.youtube.com/watch?v=jBkXbAgMj6s)
-- [S063b_numerical-integration.pdf](lecture_notes/S063b_numerical-integration.pdf): Session 63: Numerical Integration
-- [S063c_numerical-integration.pdf](lecture_notes/S063c_numerical-integration.pdf): Session 63: Numerical Integration
-- [S064a_numerical-integration-continued.pdf](lecture_notes/S064a_numerical-integration-continued.pdf): Session 64: Numerical Integration, Continued | [video](https://www.youtube.com/watch?v=zUEuKrxgHws)
-- [S064b_numerical-integration-continued.pdf](lecture_notes/S064b_numerical-integration-continued.pdf): Session 64: Numerical Integration, Continued
-- [S064c_numerical-integration-continued.pdf](lecture_notes/S064c_numerical-integration-continued.pdf): Session 64: Numerical Integration, Continued
-- [S065a_bell-curve-conclusion.pdf](lecture_notes/S065a_bell-curve-conclusion.pdf): Session 65: Bell Curve, Conclusion | [video](https://www.youtube.com/watch?v=zUEuKrxgHws)
-- [S066a_review-for-exam-3.pdf](lecture_notes/S066a_review-for-exam-3.pdf): Session 66: Review for Exam 3 | [video](https://www.youtube.com/watch?v=zUEuKrxgHws)
-- [S066b_review-for-exam-3.pdf](lecture_notes/S066b_review-for-exam-3.pdf): Session 66: Review for Exam 3
-- [S066c_review-for-exam-3.pdf](lecture_notes/S066c_review-for-exam-3.pdf): Session 66: Review for Exam 3
-- [S066d_review-for-exam-3.pdf](lecture_notes/S066d_review-for-exam-3.pdf): Session 66: Review for Exam 3
+- [S043a_definite-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/afc9cd2d3f0b87d0a313b3188013a102_MIT18_01SCF10_Ses43a.pdf): Session 43: Definite Integrals | [video](https://www.youtube.com/watch?v=hjZhPczMkL4)
+- [S043b_definite-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/4916e434b70b1e785c7642d7e0b65c23_MIT18_01SCF10_Ses43b.pdf): Session 43: Definite Integrals
+- [S044a_adding-areas-of-rectangles.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/3cdcdfc7dedd0c6b31c3d76a3df67841_MIT18_01SCF10_Ses44a.pdf): Session 44: Adding Areas of Rectangles | [video](https://www.youtube.com/watch?v=hjZhPczMkL4)
+- [S044b_adding-areas-of-rectangles.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/234e6a3637298cdd8d8291bcdd7e4f73_MIT18_01SCF10_Ses44b.pdf): Session 44: Adding Areas of Rectangles
+- [S045a_some-easy-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c60ca1629f9a9058fe3b6fe3e114fa6b_MIT18_01SCF10_Ses45a.pdf): Session 45: Some Easy Integrals | [video](https://www.youtube.com/watch?v=hjZhPczMkL4)
+- [S046a_riemann-sums.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/523ebde51093f1b01b42191bde0ec1dc_MIT18_01SCF10_Ses46a.pdf): Session 46: Riemann Sums | [video](https://www.youtube.com/watch?v=hjZhPczMkL4)
+- [S046b_riemann-sums.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/1af70924e259b81011e34de4f576057a_MIT18_01SCF10_Ses46b.pdf): Session 46: Riemann Sums
+- [S046c_riemann-sums.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6cb229e84cad282c1f02c9bd490950eb_MIT18_01SCF10_Ses46c.pdf): Session 46: Riemann Sums
+- [S047a_introduction-of-the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/3b9fc2f347fcbcbe38bd049f61f85f97_MIT18_01SCF10_Ses47a.pdf): Session 47: Introduction of the Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=1RLctDS2hUQ)
+- [S047b_introduction-of-the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/275befd7d65a08b6aff13d124e41d44a_MIT18_01SCF10_Ses47b.pdf): Session 47: Introduction of the Fundamental Theorem of Calculus
+- [S048a_the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/da3127c093b8eb7e4ab99693f1485b6b_MIT18_01SCF10_Ses48a.pdf): Session 48: The Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=1RLctDS2hUQ)
+- [S048b_the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/cd0bd7d8eca0ec001ba65b2bdf6e7ec5_MIT18_01SCF10_Ses48b.pdf): Session 48: The Fundamental Theorem of Calculus
+- [S048c_the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8237b6e329240fcc89f2dc931bf41e14_MIT18_01SCF10_Ses48c.pdf): Session 48: The Fundamental Theorem of Calculus
+- [S049a_applications-of-the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e9c3e78435d55e8c4c547331786e36f0_MIT18_01SCF10_Ses49a.pdf): Session 49: Applications of the Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=1RLctDS2hUQ)
+- [S049b_applications-of-the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/08476c85c3ec5a3fe69348e0f00212a6_MIT18_01SCF10_Ses49b.pdf): Session 49: Applications of the Fundamental Theorem of Calculus
+- [S049c_applications-of-the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/df3338c7a4e0f30c39b303d8e21b4d9d_MIT18_01SCF10_Ses49c.pdf): Session 49: Applications of the Fundamental Theorem of Calculus
+- [S050a_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7ccbc2a966279b589d2e426d86285e27_MIT18_01SCF10_Ses50a.pdf): Session 50: Combining the Fundamental Theorem and the Mean Value Theorem | [video](https://www.youtube.com/watch?v=Pd2xP5zDsRw)
+- [S050b_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/520c9c6b406e92e59c533890c5c1e8f4_MIT18_01SCF10_Ses50b.pdf): Session 50: Combining the Fundamental Theorem and the Mean Value Theorem
+- [S050c_combining-the-fundamental-theorem-and-the-mean-value-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/714de9d18a95a751ff797baa17fe6d17_MIT18_01SCF10_Ses50c.pdf): Session 50: Combining the Fundamental Theorem and the Mean Value Theorem
+- [S051a_the-second-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/2459faee7ec3308afd5cca2b95fad48e_MIT18_01SCF10_Ses51a.pdf): Session 51: The Second Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=Pd2xP5zDsRw)
+- [S051b_the-second-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/af3531d2bd95ac4e5cfb3086472e2779_MIT18_01SCF10_Ses51b.pdf): Session 51: The Second Fundamental Theorem of Calculus
+- [S052a_proving-the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/187c62fbcf12465228af0685b7afacc1_MIT18_01SCF10_Ses52a.pdf): Session 52: Proving the Fundamental Theorem of Calculus | [video](https://www.youtube.com/watch?v=Pd2xP5zDsRw)
+- [S052b_proving-the-fundamental-theorem-of-calculus.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e5e4813ac3a0b21f61532842c7ce8a8c_MIT18_01SCF10_Ses52b.pdf): Session 52: Proving the Fundamental Theorem of Calculus
+- [S053a_new-functions-from-old.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/357771ae0a60838d757b2e062650fe09_MIT18_01SCF10_Ses53a.pdf): Session 53: New Functions From Old | [video](https://www.youtube.com/watch?v=Pd2xP5zDsRw)
+- [S053b_new-functions-from-old.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c8cdad3e6b8b128d19f54b884372a8e2_MIT18_01SCF10_Ses53b.pdf): Session 53: New Functions From Old
+- [S054a_the-second-fundamental-theorem-and-ln-x.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/911e69c6592174f6865767e3db049f35_MIT18_01SCF10_Ses54a.pdf): Session 54: The Second Fundamental Theorem and ln(x) | [video](https://www.youtube.com/watch?v=_JXPe2J069c)
+- [S054b_the-second-fundamental-theorem-and-ln-x.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c8d35d09cacfda0964fa025aaf532e39_MIT18_01SCF10_Ses54b.pdf): Session 54: The Second Fundamental Theorem and ln(x)
+- [S055a_creating-new-functions-using-the-second-fundamental-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/37ea67d3369c94db84ff2586ead82c37_MIT18_01SCF10_Ses55a.pdf): Session 55: Creating New Functions Using the Second Fundamental Theorem | [video](https://www.youtube.com/watch?v=_JXPe2J069c)
+- [S055b_creating-new-functions-using-the-second-fundamental-theorem.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/bb84cc5d0b926d6c2c7429adcd68d33a_MIT18_01SCF10_Ses55b.pdf): Session 55: Creating New Functions Using the Second Fundamental Theorem
+- [S056a_geometric-interpretation-of-definite-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/01d3a640ba2bee59aabec8a6e0a8361d_MIT18_01SCF10_Ses56a.pdf): Session 56: Geometric Interpretation of Definite Integrals | [video](https://www.youtube.com/watch?v=_JXPe2J069c)
+- [S056b_geometric-interpretation-of-definite-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f150931414da32292aacb71a86a55acd_MIT18_01SCF10_Ses56b.pdf): Session 56: Geometric Interpretation of Definite Integrals
+- [S057a_how-to-calculate-volumes.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/db95459072c80eb2d2cbdb18ec0824fb_MIT18_01SCF10_Ses57a.pdf): Session 57: How to Calculate Volumes | [video](https://www.youtube.com/watch?v=ShGBRUx2ub8)
+- [S057b_how-to-calculate-volumes.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/3c3ec2a2bb1502261eb4ebcc6fb9a561_MIT18_01SCF10_Ses57b.pdf): Session 57: How to Calculate Volumes
+- [S058a_volume-of-a-sphere-revolving-about-x-axis.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c25d26b04ffe46ac331b9c63c760048b_MIT18_01SCF10_Ses58a.pdf): Session 58: Volume of a Sphere, Revolving About x-axis | [video](https://www.youtube.com/watch?v=ShGBRUx2ub8)
+- [S059a_volume-of-a-parabaloid-revolving-about-y-axis.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f0b193847ca8f817a239ad783b26db15_MIT18_01SCF10_Ses59a.pdf): Session 59: Volume of a Parabaloid, Revolving About y-axis | [video](https://www.youtube.com/watch?v=ShGBRUx2ub8)
+- [S059b_volume-of-a-parabaloid-revolving-about-y-axis.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0987196a66a20a67fdb3e07197c8fedf_MIT18_01SCF10_Ses59b.pdf): Session 59: Volume of a Parabaloid, Revolving About y-axis
+- [S060a_integrals-and-averages.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d47150e04af30cbc47b251fff57c435c_MIT18_01SCF10_Ses60a.pdf): Session 60: Integrals and Averages | [video](https://www.youtube.com/watch?v=R9a_NHXrBcg)
+- [S060b_integrals-and-averages.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/92336e25ed225ad926db6603678de789_MIT18_01SCF10_Ses60b.pdf): Session 60: Integrals and Averages
+- [S060c_integrals-and-averages.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/053b8dbd302e7ac7d59244af973f8af5_MIT18_01SCF10_Ses60c.pdf): Session 60: Integrals and Averages
+- [S061a_integrals-and-weighted-averages.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/14798b1a310b0f2917e2d1cecd7494bf_MIT18_01SCF10_Ses61a.pdf): Session 61: Integrals and Weighted Averages | videos: [1](https://www.youtube.com/watch?v=R9a_NHXrBcg), [2](https://www.youtube.com/watch?v=ShGBRUx2ub8)
+- [S061b_integrals-and-weighted-averages.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/927c654635fcde8b889a90de5659c5f4_MIT18_01SCF10_Ses61b.pdf): Session 61: Integrals and Weighted Averages
+- [S061c_integrals-and-weighted-averages.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d9ddb3fceb1e2ced3dd2468d2754279c_MIT18_01SCF10_Ses61c.pdf): Session 61: Integrals and Weighted Averages
+- [S062a_integrals-and-probability.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ca87fbbc7c39c0e65522e050f1247b3d_MIT18_01SCF10_Ses62a.pdf): Session 62: Integrals and Probability | videos: [1](https://www.youtube.com/watch?v=R9a_NHXrBcg), [2](https://www.youtube.com/watch?v=jBkXbAgMj6s)
+- [S062b_integrals-and-probability.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6a9f76ca1bd1827a26b6a6918f1e0128_MIT18_01SCF10_Ses62b.pdf): Session 62: Integrals and Probability
+- [S062c_integrals-and-probability.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b78e162391e19d17647b87d398527a9a_MIT18_01SCF10_Ses62c.pdf): Session 62: Integrals and Probability
+- [S062d_integrals-and-probability.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e334c8166da0d389882d6dfbc4558477_MIT18_01SCF10_Ses62d.pdf): Session 62: Integrals and Probability
+- [S063a_numerical-integration.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0cf9871c995f6ff30af82618990f8961_MIT18_01SCF10_Ses63a.pdf): Session 63: Numerical Integration | [video](https://www.youtube.com/watch?v=jBkXbAgMj6s)
+- [S063b_numerical-integration.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/06b0e78cfd2827377957ed72d5149ec8_MIT18_01SCF10_Ses63b.pdf): Session 63: Numerical Integration
+- [S063c_numerical-integration.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a9e3cf4f65b01e02b81a07867b883466_MIT18_01SCF10_Ses63c.pdf): Session 63: Numerical Integration
+- [S064a_numerical-integration-continued.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/85fe52841cc95fcfbd6cb13d068be87e_MIT18_01SCF10_Ses64a.pdf): Session 64: Numerical Integration, Continued | [video](https://www.youtube.com/watch?v=zUEuKrxgHws)
+- [S064b_numerical-integration-continued.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/580bd75e9da86878efd3a04e3b959f13_MIT18_01SCF10_Ses64b.pdf): Session 64: Numerical Integration, Continued
+- [S064c_numerical-integration-continued.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d8e6f6997d2b7f4a09f823dfcad065cc_MIT18_01SCF10_Ses64c.pdf): Session 64: Numerical Integration, Continued
+- [S065a_bell-curve-conclusion.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8f010974972c100f3627d4d7d55aca35_MIT18_01SCF10_Ses65a.pdf): Session 65: Bell Curve, Conclusion | [video](https://www.youtube.com/watch?v=zUEuKrxgHws)
+- [S066a_review-for-exam-3.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/bd410c3debd2ef06f041db5d0a55c56f_MIT18_01SCF10_Ses66a.pdf): Session 66: Review for Exam 3 | [video](https://www.youtube.com/watch?v=zUEuKrxgHws)
+- [S066b_review-for-exam-3.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/21d83f839bd50c9cc132f77d2bb4b093_MIT18_01SCF10_Ses66b.pdf): Session 66: Review for Exam 3
+- [S066c_review-for-exam-3.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8b141c535974d7b5c11dc2ca9fbb8fed_MIT18_01SCF10_Ses66c.pdf): Session 66: Review for Exam 3
+- [S066d_review-for-exam-3.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0a836d46dd8efde5207d9e0ae45792b1_MIT18_01SCF10_Ses66d.pdf): Session 66: Review for Exam 3
 
 **4. Techniques of Integration**
 
-- [S068a_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf](lecture_notes/S068a_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf): Session 68: Integral of sin^n(x) cos^m(x), Odd Exponents | [video](https://www.youtube.com/watch?v=Bv9kVDcj7yo)
-- [S068b_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf](lecture_notes/S068b_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf): Session 68: Integral of sin^n(x) cos^m(x), Odd Exponents
-- [S068c_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf](lecture_notes/S068c_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf): Session 68: Integral of sin^n(x) cos^m(x), Odd Exponents
-- [S068d_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf](lecture_notes/S068d_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf): Session 68: Integral of sin^n(x) cos^m(x), Odd Exponents
-- [S069a_integral-of-sin-n-x-cos-m-x-even-exponents.pdf](lecture_notes/S069a_integral-of-sin-n-x-cos-m-x-even-exponents.pdf): Session 69: Integral of sin^n(x) cos^m(x), Even Exponents | [video](https://www.youtube.com/watch?v=Bv9kVDcj7yo)
-- [S069b_integral-of-sin-n-x-cos-m-x-even-exponents.pdf](lecture_notes/S069b_integral-of-sin-n-x-cos-m-x-even-exponents.pdf): Session 69: Integral of sin^n(x) cos^m(x), Even Exponents
-- [S070a_preview-of-trig-substitution-and-polar-coordinates.pdf](lecture_notes/S070a_preview-of-trig-substitution-and-polar-coordinates.pdf): Session 70: Preview of Trig Substitution and Polar Coordinates | [video](https://www.youtube.com/watch?v=Bv9kVDcj7yo)
-- [S071a_integrals-involving-secant-cosecant-and-cotangent.pdf](lecture_notes/S071a_integrals-involving-secant-cosecant-and-cotangent.pdf): Session 71: Integrals Involving secant, cosecant and cotangent | [video](https://www.youtube.com/watch?v=CXKoCMVqM9s)
-- [S071b_integrals-involving-secant-cosecant-and-cotangent.pdf](lecture_notes/S071b_integrals-involving-secant-cosecant-and-cotangent.pdf): Session 71: Integrals Involving secant, cosecant and cotangent
-- [S071c_integrals-involving-secant-cosecant-and-cotangent.pdf](lecture_notes/S071c_integrals-involving-secant-cosecant-and-cotangent.pdf): Session 71: Integrals Involving secant, cosecant and cotangent
-- [S071d_integrals-involving-secant-cosecant-and-cotangent.pdf](lecture_notes/S071d_integrals-involving-secant-cosecant-and-cotangent.pdf): Session 71: Integrals Involving secant, cosecant and cotangent
-- [S072a_trig-substitution.pdf](lecture_notes/S072a_trig-substitution.pdf): Session 72: Trig Substitution | [video](https://www.youtube.com/watch?v=CXKoCMVqM9s)
-- [S072b_trig-substitution.pdf](lecture_notes/S072b_trig-substitution.pdf): Session 72: Trig Substitution
-- [S072c_trig-substitution.pdf](lecture_notes/S072c_trig-substitution.pdf): Session 72: Trig Substitution
-- [S073a_completing-the-square.pdf](lecture_notes/S073a_completing-the-square.pdf): Session 73: Completing the Square | [video](https://www.youtube.com/watch?v=CXKoCMVqM9s)
-- [S074a_integration-by-partial-fractions.pdf](lecture_notes/S074a_integration-by-partial-fractions.pdf): Session 74: Integration by Partial Fractions | [video](https://www.youtube.com/watch?v=HgEqXhsIq_g)
-- [S074b_integration-by-partial-fractions.pdf](lecture_notes/S074b_integration-by-partial-fractions.pdf): Session 74: Integration by Partial Fractions
-- [S074c_integration-by-partial-fractions.pdf](lecture_notes/S074c_integration-by-partial-fractions.pdf): Session 74: Integration by Partial Fractions
-- [S075a_advanced-partial-fractions.pdf](lecture_notes/S075a_advanced-partial-fractions.pdf): Session 75: Advanced Partial Fractions | videos: [1](https://www.youtube.com/watch?v=HgEqXhsIq_g), [2](https://www.youtube.com/watch?v=aeXp1zC6Hls)
-- [S075b_advanced-partial-fractions.pdf](lecture_notes/S075b_advanced-partial-fractions.pdf): Session 75: Advanced Partial Fractions
-- [S075c_advanced-partial-fractions.pdf](lecture_notes/S075c_advanced-partial-fractions.pdf): Session 75: Advanced Partial Fractions
-- [S075d_advanced-partial-fractions.pdf](lecture_notes/S075d_advanced-partial-fractions.pdf): Session 75: Advanced Partial Fractions
-- [S076a_integration-by-parts.pdf](lecture_notes/S076a_integration-by-parts.pdf): Session 76: Integration by Parts | [video](https://www.youtube.com/watch?v=aeXp1zC6Hls)
-- [S076b_integration-by-parts.pdf](lecture_notes/S076b_integration-by-parts.pdf): Session 76: Integration by Parts
-- [S076c_integration-by-parts.pdf](lecture_notes/S076c_integration-by-parts.pdf): Session 76: Integration by Parts
-- [S076d_integration-by-parts.pdf](lecture_notes/S076d_integration-by-parts.pdf): Session 76: Integration by Parts
-- [S076e_integration-by-parts.pdf](lecture_notes/S076e_integration-by-parts.pdf): Session 76: Integration by Parts
-- [S077a_volume-of-a-wine-glass.pdf](lecture_notes/S077a_volume-of-a-wine-glass.pdf): Session 77: Volume of a Wine Glass | [video](https://www.youtube.com/watch?v=aeXp1zC6Hls)
-- [S077b_volume-of-a-wine-glass.pdf](lecture_notes/S077b_volume-of-a-wine-glass.pdf): Session 77: Volume of a Wine Glass
-- [S078a_computing-the-length-of-a-curve.pdf](lecture_notes/S078a_computing-the-length-of-a-curve.pdf): Session 78: Computing the Length of a Curve | [video](https://www.youtube.com/watch?v=TpWQlKHPyJ4)
-- [S078b_computing-the-length-of-a-curve.pdf](lecture_notes/S078b_computing-the-length-of-a-curve.pdf): Session 78: Computing the Length of a Curve
-- [S078c_computing-the-length-of-a-curve.pdf](lecture_notes/S078c_computing-the-length-of-a-curve.pdf): Session 78: Computing the Length of a Curve
-- [S078d_computing-the-length-of-a-curve.pdf](lecture_notes/S078d_computing-the-length-of-a-curve.pdf): Session 78: Computing the Length of a Curve
-- [S079a_surface-area.pdf](lecture_notes/S079a_surface-area.pdf): Session 79: Surface Area | [video](https://www.youtube.com/watch?v=TpWQlKHPyJ4)
-- [S079b_surface-area.pdf](lecture_notes/S079b_surface-area.pdf): Session 79: Surface Area
-- [S080a_parametric-curves.pdf](lecture_notes/S080a_parametric-curves.pdf): Session 80: Parametric Curves | videos: [1](https://www.youtube.com/watch?v=TpWQlKHPyJ4), [2](https://www.youtube.com/watch?v=XRkgBWbWvg4)
-- [S080b_parametric-curves.pdf](lecture_notes/S080b_parametric-curves.pdf): Session 80: Parametric Curves
-- [S080c_parametric-curves.pdf](lecture_notes/S080c_parametric-curves.pdf): Session 80: Parametric Curves
-- [S081a_examples-using-parametrized-curves.pdf](lecture_notes/S081a_examples-using-parametrized-curves.pdf): Session 81: Examples Using Parametrized Curves | [video](https://www.youtube.com/watch?v=XRkgBWbWvg4)
-- [S081b_examples-using-parametrized-curves.pdf](lecture_notes/S081b_examples-using-parametrized-curves.pdf): Session 81: Examples Using Parametrized Curves
-- [S082a_polar-coordinates.pdf](lecture_notes/S082a_polar-coordinates.pdf): Session 82: Polar Coordinates | [video](https://www.youtube.com/watch?v=XRkgBWbWvg4)
-- [S082b_polar-coordinates.pdf](lecture_notes/S082b_polar-coordinates.pdf): Session 82: Polar Coordinates
-- [S082c_polar-coordinates.pdf](lecture_notes/S082c_polar-coordinates.pdf): Session 82: Polar Coordinates
-- [S082d_polar-coordinates.pdf](lecture_notes/S082d_polar-coordinates.pdf): Session 82: Polar Coordinates
-- [S083a_polar-coordinates-continued.pdf](lecture_notes/S083a_polar-coordinates-continued.pdf): Session 83: Polar Coordinates, Continued | [video](https://www.youtube.com/watch?v=BGE3wb7H2PA)
-- [S083b_polar-coordinates-continued.pdf](lecture_notes/S083b_polar-coordinates-continued.pdf): Session 83: Polar Coordinates, Continued
-- [S084a_polar-coordinates-and-graphing.pdf](lecture_notes/S084a_polar-coordinates-and-graphing.pdf): Session 84: Polar Coordinates and Graphing | [video](https://www.youtube.com/watch?v=BGE3wb7H2PA)
-- [S084b_polar-coordinates-and-graphing.pdf](lecture_notes/S084b_polar-coordinates-and-graphing.pdf): Session 84: Polar Coordinates and Graphing
-- [S084c_polar-coordinates-and-graphing.pdf](lecture_notes/S084c_polar-coordinates-and-graphing.pdf): Session 84: Polar Coordinates and Graphing
-- [S085a_review-for-exam-4.pdf](lecture_notes/S085a_review-for-exam-4.pdf): Session 85: Review for Exam 4 | [video](https://www.youtube.com/watch?v=BGE3wb7H2PA)
-- [S085b_review-for-exam-4.pdf](lecture_notes/S085b_review-for-exam-4.pdf): Session 85: Review for Exam 4
-- [S085c_review-for-exam-4.pdf](lecture_notes/S085c_review-for-exam-4.pdf): Session 85: Review for Exam 4
+- [S068a_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/24110cac2bff3cb632e69a79fd67d6ae_MIT18_01SCF10_Ses68a.pdf): Session 68: Integral of sin^n(x) cos^m(x), Odd Exponents | [video](https://www.youtube.com/watch?v=Bv9kVDcj7yo)
+- [S068b_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d756b28fd761d982a79b6f24a34fb2c6_MIT18_01SCF10_Ses68b.pdf): Session 68: Integral of sin^n(x) cos^m(x), Odd Exponents
+- [S068c_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d06be191dc8fe7aea6c0b4ef7e9e2d16_MIT18_01SCF10_Ses68c.pdf): Session 68: Integral of sin^n(x) cos^m(x), Odd Exponents
+- [S068d_integral-of-sin-n-x-cos-m-x-odd-exponents.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7f42e1903761541aa5a2c23ecc46fe7a_MIT18_01SCF10_Ses68d.pdf): Session 68: Integral of sin^n(x) cos^m(x), Odd Exponents
+- [S069a_integral-of-sin-n-x-cos-m-x-even-exponents.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6cdd1829fb6fd7393cf913c012551d7f_MIT18_01SCF10_Ses69a.pdf): Session 69: Integral of sin^n(x) cos^m(x), Even Exponents | [video](https://www.youtube.com/watch?v=Bv9kVDcj7yo)
+- [S069b_integral-of-sin-n-x-cos-m-x-even-exponents.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c049421971b16bfee16828e88ea87496_MIT18_01SCF10_Ses69b.pdf): Session 69: Integral of sin^n(x) cos^m(x), Even Exponents
+- [S070a_preview-of-trig-substitution-and-polar-coordinates.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/28c569c5d8e79b7e1a2be1755de42d25_MIT18_01SCF10_Ses70a.pdf): Session 70: Preview of Trig Substitution and Polar Coordinates | [video](https://www.youtube.com/watch?v=Bv9kVDcj7yo)
+- [S071a_integrals-involving-secant-cosecant-and-cotangent.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/361e135c566d33d2543b9aa1c9405f87_MIT18_01SCF10_Ses71a.pdf): Session 71: Integrals Involving secant, cosecant and cotangent | [video](https://www.youtube.com/watch?v=CXKoCMVqM9s)
+- [S071b_integrals-involving-secant-cosecant-and-cotangent.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0246e09f749e8f2c509f5e9e5fab9818_MIT18_01SCF10_Ses71b.pdf): Session 71: Integrals Involving secant, cosecant and cotangent
+- [S071c_integrals-involving-secant-cosecant-and-cotangent.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7826f6f405872339b06e3e87b4ea291d_MIT18_01SCF10_Ses71c.pdf): Session 71: Integrals Involving secant, cosecant and cotangent
+- [S071d_integrals-involving-secant-cosecant-and-cotangent.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b87628b943b8b9eb87f9c355091b080e_MIT18_01SCF10_Ses71d.pdf): Session 71: Integrals Involving secant, cosecant and cotangent
+- [S072a_trig-substitution.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fed451b06b0f0f2fdd3b680f8ba5ca70_MIT18_01SCF10_Ses72a.pdf): Session 72: Trig Substitution | [video](https://www.youtube.com/watch?v=CXKoCMVqM9s)
+- [S072b_trig-substitution.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b38610b62565b666eca180c95f751f4f_MIT18_01SCF10_Ses72b.pdf): Session 72: Trig Substitution
+- [S072c_trig-substitution.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a1cbe60fc3cc55d452909adb6756d1c5_MIT18_01SCF10_Ses72c.pdf): Session 72: Trig Substitution
+- [S073a_completing-the-square.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fb9139b81f463eaa67642bcc598c620b_MIT18_01SCF10_Ses73a.pdf): Session 73: Completing the Square | [video](https://www.youtube.com/watch?v=CXKoCMVqM9s)
+- [S074a_integration-by-partial-fractions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6eea4c778beb1a4d20c09ff69aee364f_MIT18_01SCF10_Ses74a.pdf): Session 74: Integration by Partial Fractions | [video](https://www.youtube.com/watch?v=HgEqXhsIq_g)
+- [S074b_integration-by-partial-fractions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f5bfda06e197c3be37bb46cb27dd83db_MIT18_01SCF10_Ses74b.pdf): Session 74: Integration by Partial Fractions
+- [S074c_integration-by-partial-fractions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fb05f2c841853ffbbd15d83c22c2055d_MIT18_01SCF10_Ses74c.pdf): Session 74: Integration by Partial Fractions
+- [S075a_advanced-partial-fractions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/3b3d89940e5c01c44288a15fa6a15a00_MIT18_01SCF10_Ses75a.pdf): Session 75: Advanced Partial Fractions | videos: [1](https://www.youtube.com/watch?v=HgEqXhsIq_g), [2](https://www.youtube.com/watch?v=aeXp1zC6Hls)
+- [S075b_advanced-partial-fractions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8a0cc337ce7bb237837147c9fffad4a5_MIT18_01SCF10_Ses75b.pdf): Session 75: Advanced Partial Fractions
+- [S075c_advanced-partial-fractions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/cff6b7427fb9066272f65361fa59aa83_MIT18_01SCF10_Ses75c.pdf): Session 75: Advanced Partial Fractions
+- [S075d_advanced-partial-fractions.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/9dc35202a67d316ecff8020ad5ab5f80_MIT18_01SCF10_Ses75d.pdf): Session 75: Advanced Partial Fractions
+- [S076a_integration-by-parts.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/2516a0cdd9a1bb90e78336cf11d556fe_MIT18_01SCF10_Ses76a.pdf): Session 76: Integration by Parts | [video](https://www.youtube.com/watch?v=aeXp1zC6Hls)
+- [S076b_integration-by-parts.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/63e79bee226f88b7aa27482bbef0713f_MIT18_01SCF10_Ses76b.pdf): Session 76: Integration by Parts
+- [S076c_integration-by-parts.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ef17da9345cdba981a582b8658799a4e_MIT18_01SCF10_Ses76c.pdf): Session 76: Integration by Parts
+- [S076d_integration-by-parts.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a763731db0c35193e31e3c7fedc378fd_MIT18_01SCF10_Ses76d.pdf): Session 76: Integration by Parts
+- [S076e_integration-by-parts.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/326abc19e334ea879a2c03b2171648ad_MIT18_01SCF10_Ses76e.pdf): Session 76: Integration by Parts
+- [S077a_volume-of-a-wine-glass.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ad3a19fc151451ab0a8784d6076db55f_MIT18_01SCF10_Ses77a.pdf): Session 77: Volume of a Wine Glass | [video](https://www.youtube.com/watch?v=aeXp1zC6Hls)
+- [S077b_volume-of-a-wine-glass.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0e7db8a31431750b188e8750d34ef8d4_MIT18_01SCF10_Ses77b.pdf): Session 77: Volume of a Wine Glass
+- [S078a_computing-the-length-of-a-curve.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6a49976889ea6a91722f0caf8e32c828_MIT18_01SCF10_Ses78a.pdf): Session 78: Computing the Length of a Curve | [video](https://www.youtube.com/watch?v=TpWQlKHPyJ4)
+- [S078b_computing-the-length-of-a-curve.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a6c9549714d36c8363bd7cace8382579_MIT18_01SCF10_Ses78b.pdf): Session 78: Computing the Length of a Curve
+- [S078c_computing-the-length-of-a-curve.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7520a365f27cd00445012bd383d7b9ed_MIT18_01SCF10_Ses78c.pdf): Session 78: Computing the Length of a Curve
+- [S078d_computing-the-length-of-a-curve.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7f65f0e56a0941f3720dc79b89c6de37_MIT18_01SCF10_Ses78d.pdf): Session 78: Computing the Length of a Curve
+- [S079a_surface-area.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/2e10076b7745ad54a6fe43a52a7d043c_MIT18_01SCF10_Ses79a.pdf): Session 79: Surface Area | [video](https://www.youtube.com/watch?v=TpWQlKHPyJ4)
+- [S079b_surface-area.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/dd3b0303c4dd500cacac6ad061548b48_MIT18_01SCF10_Ses79b.pdf): Session 79: Surface Area
+- [S080a_parametric-curves.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8dfde3740446696d8d98f6ce2d33de03_MIT18_01SCF10_Ses80a.pdf): Session 80: Parametric Curves | videos: [1](https://www.youtube.com/watch?v=TpWQlKHPyJ4), [2](https://www.youtube.com/watch?v=XRkgBWbWvg4)
+- [S080b_parametric-curves.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/07a045412b6c1539c2d0c4a757a8c964_MIT18_01SCF10_Ses80b.pdf): Session 80: Parametric Curves
+- [S080c_parametric-curves.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/72fb39fd1936c1c48848fa9658285497_MIT18_01SCF10_Ses80c.pdf): Session 80: Parametric Curves
+- [S081a_examples-using-parametrized-curves.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f6b80bf9237279fe2b9dd35275ad8f74_MIT18_01SCF10_Ses81a.pdf): Session 81: Examples Using Parametrized Curves | [video](https://www.youtube.com/watch?v=XRkgBWbWvg4)
+- [S081b_examples-using-parametrized-curves.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/1fde91f9aaff3f81a3e226a634fbcb73_MIT18_01SCF10_Ses81b.pdf): Session 81: Examples Using Parametrized Curves
+- [S082a_polar-coordinates.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/28e29ec35ff9af85cb9ba7f176f3c41b_MIT18_01SCF10_Ses82a.pdf): Session 82: Polar Coordinates | [video](https://www.youtube.com/watch?v=XRkgBWbWvg4)
+- [S082b_polar-coordinates.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/314dbc6c5650dbaa248f396fd5226034_MIT18_01SCF10_Ses82b.pdf): Session 82: Polar Coordinates
+- [S082c_polar-coordinates.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e47d40e3addca4b7f5df82df71e748a9_MIT18_01SCF10_Ses82c.pdf): Session 82: Polar Coordinates
+- [S082d_polar-coordinates.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ff8afc03e73e71fbf141c3c2ba7dbea7_MIT18_01SCF10_Ses82d.pdf): Session 82: Polar Coordinates
+- [S083a_polar-coordinates-continued.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/478c26455ea963b7ba6bf795d6f4ecfc_MIT18_01SCF10_Ses83a.pdf): Session 83: Polar Coordinates, Continued | [video](https://www.youtube.com/watch?v=BGE3wb7H2PA)
+- [S083b_polar-coordinates-continued.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/545fbd5776098bdc96b6cdc702211d7b_MIT18_01SCF10_Ses83b.pdf): Session 83: Polar Coordinates, Continued
+- [S084a_polar-coordinates-and-graphing.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/c1688473d6e7a2a6cacaefdc456bf102_MIT18_01SCF10_Ses84a.pdf): Session 84: Polar Coordinates and Graphing | [video](https://www.youtube.com/watch?v=BGE3wb7H2PA)
+- [S084b_polar-coordinates-and-graphing.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/af708d30978df0829e683d5ad3173cd6_MIT18_01SCF10_Ses84b.pdf): Session 84: Polar Coordinates and Graphing
+- [S084c_polar-coordinates-and-graphing.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/958d7ea5f505b8ed797787befee0e4a4_MIT18_01SCF10_Ses84c.pdf): Session 84: Polar Coordinates and Graphing
+- [S085a_review-for-exam-4.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/fb19b1a2136ea6b6884baf5aa83e09c4_MIT18_01SCF10_Ses85a.pdf): Session 85: Review for Exam 4 | [video](https://www.youtube.com/watch?v=BGE3wb7H2PA)
+- [S085b_review-for-exam-4.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/f0894469b98e99a209ff44ebf8d87cfa_MIT18_01SCF10_Ses85b.pdf): Session 85: Review for Exam 4
+- [S085c_review-for-exam-4.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a1a3728fe67e741b23a12bc24d01954b_MIT18_01SCF10_Ses85c.pdf): Session 85: Review for Exam 4
 
 **5. Exploring the Infinite**
 
-- [S087a_lhospitals-rule.pdf](lecture_notes/S087a_lhospitals-rule.pdf): Session 87: L'Hospital's Rule | [video](https://www.youtube.com/watch?v=PNTnmH6jsRI)
-- [S087b_lhospitals-rule.pdf](lecture_notes/S087b_lhospitals-rule.pdf): Session 87: L'Hospital's Rule
-- [S087c_lhospitals-rule.pdf](lecture_notes/S087c_lhospitals-rule.pdf): Session 87: L'Hospital's Rule
-- [S088a_examples-of-lhospitals-rule.pdf](lecture_notes/S088a_examples-of-lhospitals-rule.pdf): Session 88: Examples of L'Hospital's Rule | [video](https://www.youtube.com/watch?v=PNTnmH6jsRI)
-- [S088b_examples-of-lhospitals-rule.pdf](lecture_notes/S088b_examples-of-lhospitals-rule.pdf): Session 88: Examples of L'Hospital's Rule
-- [S088c_examples-of-lhospitals-rule.pdf](lecture_notes/S088c_examples-of-lhospitals-rule.pdf): Session 88: Examples of L'Hospital's Rule
-- [S088d_examples-of-lhospitals-rule.pdf](lecture_notes/S088d_examples-of-lhospitals-rule.pdf): Session 88: Examples of L'Hospital's Rule
-- [S089a_lhospitals-rule-and-rates-of-growth.pdf](lecture_notes/S089a_lhospitals-rule-and-rates-of-growth.pdf): Session 89: L'Hospital's Rule and Rates of Growth | [video](https://www.youtube.com/watch?v=PNTnmH6jsRI)
-- [S089b_lhospitals-rule-and-rates-of-growth.pdf](lecture_notes/S089b_lhospitals-rule-and-rates-of-growth.pdf): Session 89: L'Hospital's Rule and Rates of Growth
-- [S089c_lhospitals-rule-and-rates-of-growth.pdf](lecture_notes/S089c_lhospitals-rule-and-rates-of-growth.pdf): Session 89: L'Hospital's Rule and Rates of Growth
-- [S090a_advanced-examples-of-lhospitals-rule.pdf](lecture_notes/S090a_advanced-examples-of-lhospitals-rule.pdf): Session 90: Advanced Examples of L'Hospital's Rule | videos: [1](https://www.youtube.com/watch?v=KhwQKE_tld0), [2](https://www.youtube.com/watch?v=PNTnmH6jsRI), [3](https://www.youtube.com/watch?v=QKXAd2PhZGY)
-- [S091a_improper-integrals.pdf](lecture_notes/S091a_improper-integrals.pdf): Session 91: Improper Integrals | [video](https://www.youtube.com/watch?v=KhwQKE_tld0)
-- [S091b_improper-integrals.pdf](lecture_notes/S091b_improper-integrals.pdf): Session 91: Improper Integrals
-- [S091c_improper-integrals.pdf](lecture_notes/S091c_improper-integrals.pdf): Session 91: Improper Integrals
-- [S091d_improper-integrals.pdf](lecture_notes/S091d_improper-integrals.pdf): Session 91: Improper Integrals
-- [S091e_improper-integrals.pdf](lecture_notes/S091e_improper-integrals.pdf): Session 91: Improper Integrals
-- [S092a_integral-comparison.pdf](lecture_notes/S092a_integral-comparison.pdf): Session 92: Integral Comparison | [video](https://www.youtube.com/watch?v=KhwQKE_tld0)
-- [S092b_integral-comparison.pdf](lecture_notes/S092b_integral-comparison.pdf): Session 92: Integral Comparison
-- [S092c_integral-comparison.pdf](lecture_notes/S092c_integral-comparison.pdf): Session 92: Integral Comparison
-- [S093a_indefinite-integrals-and-singularities.pdf](lecture_notes/S093a_indefinite-integrals-and-singularities.pdf): Session 93: Indefinite Integrals and Singularities | videos: [1](https://www.youtube.com/watch?v=KhwQKE_tld0), [2](https://www.youtube.com/watch?v=MK_0QHbUnIA)
-- [S093b_indefinite-integrals-and-singularities.pdf](lecture_notes/S093b_indefinite-integrals-and-singularities.pdf): Session 93: Indefinite Integrals and Singularities
-- [S093c_indefinite-integrals-and-singularities.pdf](lecture_notes/S093c_indefinite-integrals-and-singularities.pdf): Session 93: Indefinite Integrals and Singularities
-- [S094a_infinite-series.pdf](lecture_notes/S094a_infinite-series.pdf): Session 94: Infinite Series | [video](https://www.youtube.com/watch?v=MK_0QHbUnIA)
-- [S094b_infinite-series.pdf](lecture_notes/S094b_infinite-series.pdf): Session 94: Infinite Series
-- [S094c_infinite-series.pdf](lecture_notes/S094c_infinite-series.pdf): Session 94: Infinite Series
-- [S094d_infinite-series.pdf](lecture_notes/S094d_infinite-series.pdf): Session 94: Infinite Series
-- [S095a_series-comparison.pdf](lecture_notes/S095a_series-comparison.pdf): Session 95: Series Comparison | [video](https://www.youtube.com/watch?v=MK_0QHbUnIA)
-- [S095b_series-comparison.pdf](lecture_notes/S095b_series-comparison.pdf): Session 95: Series Comparison
-- [S095c_series-comparison.pdf](lecture_notes/S095c_series-comparison.pdf): Session 95: Series Comparison
-- [S096a_stacking-blocks.pdf](lecture_notes/S096a_stacking-blocks.pdf): Session 96: Stacking Blocks | videos: [1](https://www.youtube.com/watch?v=MK_0QHbUnIA), [2](https://www.youtube.com/watch?v=wOHrNt9ScYs)
-- [S096b_stacking-blocks.pdf](lecture_notes/S096b_stacking-blocks.pdf): Session 96: Stacking Blocks
-- [S097a_power-series.pdf](lecture_notes/S097a_power-series.pdf): Session 97: Power Series | [video](https://www.youtube.com/watch?v=wOHrNt9ScYs)
-- [S097b_power-series.pdf](lecture_notes/S097b_power-series.pdf): Session 97: Power Series
-- [S098a_taylors-series.pdf](lecture_notes/S098a_taylors-series.pdf): Session 98: Taylor's Series | [video](https://www.youtube.com/watch?v=wOHrNt9ScYs)
-- [S098b_taylors-series.pdf](lecture_notes/S098b_taylors-series.pdf): Session 98: Taylor's Series
-- [S099a_taylors-series-continued.pdf](lecture_notes/S099a_taylors-series-continued.pdf): Session 99: Taylor's Series, Continued | [video](https://www.youtube.com/watch?v=--lPz7VFnKI)
-- [S099b_taylors-series-continued.pdf](lecture_notes/S099b_taylors-series-continued.pdf): Session 99: Taylor's Series, Continued
-- [S099c_taylors-series-continued.pdf](lecture_notes/S099c_taylors-series-continued.pdf): Session 99: Taylor's Series, Continued
-- [S100a_operations-on-power-series.pdf](lecture_notes/S100a_operations-on-power-series.pdf): Session 100: Operations on Power Series | [video](https://www.youtube.com/watch?v=--lPz7VFnKI)
-- [S100b_operations-on-power-series.pdf](lecture_notes/S100b_operations-on-power-series.pdf): Session 100: Operations on Power Series
-- [S100c_operations-on-power-series.pdf](lecture_notes/S100c_operations-on-power-series.pdf): Session 100: Operations on Power Series
-- [S100d_operations-on-power-series.pdf](lecture_notes/S100d_operations-on-power-series.pdf): Session 100: Operations on Power Series
-- [S100e_operations-on-power-series.pdf](lecture_notes/S100e_operations-on-power-series.pdf): Session 100: Operations on Power Series
-- [S101a_conclusion.pdf](lecture_notes/S101a_conclusion.pdf): Session 101: Conclusion | [video](https://www.youtube.com/watch?v=--lPz7VFnKI)
+- [S087a_lhospitals-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/1272ef668d6d89eba3a6c00286240acb_MIT18_01SCF10_Ses87a.pdf): Session 87: L'Hospital's Rule | [video](https://www.youtube.com/watch?v=PNTnmH6jsRI)
+- [S087b_lhospitals-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/75ee38ddaf6350656812e94a7bebe32d_MIT18_01SCF10_Ses87b.pdf): Session 87: L'Hospital's Rule
+- [S087c_lhospitals-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/6427133502cdbcd99dfb974e13aa9d3e_MIT18_01SCF10_Ses87c.pdf): Session 87: L'Hospital's Rule
+- [S088a_examples-of-lhospitals-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ee82d7563622fa5e8180d2938d4c62e7_MIT18_01SCF10_Ses88a.pdf): Session 88: Examples of L'Hospital's Rule | [video](https://www.youtube.com/watch?v=PNTnmH6jsRI)
+- [S088b_examples-of-lhospitals-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/98e9e2eba406e051a6a8899bd404c886_MIT18_01SCF10_Ses88b.pdf): Session 88: Examples of L'Hospital's Rule
+- [S088c_examples-of-lhospitals-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a106982e10c2e7869b8eb34823408739_MIT18_01SCF10_Ses88c.pdf): Session 88: Examples of L'Hospital's Rule
+- [S088d_examples-of-lhospitals-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/087fa3b146bb594e84a92a55e4e336dc_MIT18_01SCF10_Ses88d.pdf): Session 88: Examples of L'Hospital's Rule
+- [S089a_lhospitals-rule-and-rates-of-growth.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d98016dcc13f1485fbdd9d23b36ed376_MIT18_01SCF10_Ses89a.pdf): Session 89: L'Hospital's Rule and Rates of Growth | [video](https://www.youtube.com/watch?v=PNTnmH6jsRI)
+- [S089b_lhospitals-rule-and-rates-of-growth.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/2c20d1536b34162e85f0a8c2d4e405f5_MIT18_01SCF10_Ses89b.pdf): Session 89: L'Hospital's Rule and Rates of Growth
+- [S089c_lhospitals-rule-and-rates-of-growth.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/9c9fed8a05ffaec6b597ca77756bb91f_MIT18_01SCF10_Ses89c.pdf): Session 89: L'Hospital's Rule and Rates of Growth
+- [S090a_advanced-examples-of-lhospitals-rule.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a836267e97f450ae2bc7588b73a9ffc6_MIT18_01SCF10_Ses90a.pdf): Session 90: Advanced Examples of L'Hospital's Rule | videos: [1](https://www.youtube.com/watch?v=KhwQKE_tld0), [2](https://www.youtube.com/watch?v=PNTnmH6jsRI), [3](https://www.youtube.com/watch?v=QKXAd2PhZGY)
+- [S091a_improper-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b0cf17a86efe52b18ca1b1b9450a65e4_MIT18_01SCF10_Ses91a.pdf): Session 91: Improper Integrals | [video](https://www.youtube.com/watch?v=KhwQKE_tld0)
+- [S091b_improper-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/367637b0b2bd20a74315ce8b233ef4e3_MIT18_01SCF10_Ses91b.pdf): Session 91: Improper Integrals
+- [S091c_improper-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/84dd90e10f6a430c4880d3ef2b74e654_MIT18_01SCF10_Ses91c.pdf): Session 91: Improper Integrals
+- [S091d_improper-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/3436435ea9b2f8a9ce0ea837d1e64217_MIT18_01SCF10_Ses91d.pdf): Session 91: Improper Integrals
+- [S091e_improper-integrals.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ff71b3c9398957eca43864994760b4a7_MIT18_01SCF10_Ses91e.pdf): Session 91: Improper Integrals
+- [S092a_integral-comparison.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d0076e85a10312808e7fb4b1bad3c6ba_MIT18_01SCF10_Ses92a.pdf): Session 92: Integral Comparison | [video](https://www.youtube.com/watch?v=KhwQKE_tld0)
+- [S092b_integral-comparison.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/dc8312d28d47742242c9c84b8b8f4925_MIT18_01SCF10_Ses92b.pdf): Session 92: Integral Comparison
+- [S092c_integral-comparison.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/5b2a4c9e8a966c8aab9f7e8a347a5401_MIT18_01SCF10_Ses92c.pdf): Session 92: Integral Comparison
+- [S093a_indefinite-integrals-and-singularities.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7bb947636ab18b0887457c00209ab38e_MIT18_01SCF10_Ses93a.pdf): Session 93: Indefinite Integrals and Singularities | videos: [1](https://www.youtube.com/watch?v=KhwQKE_tld0), [2](https://www.youtube.com/watch?v=MK_0QHbUnIA)
+- [S093b_indefinite-integrals-and-singularities.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d19310b79b987c8698b3e1727e9cd2f7_MIT18_01SCF10_Ses93b.pdf): Session 93: Indefinite Integrals and Singularities
+- [S093c_indefinite-integrals-and-singularities.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/04e2737be62ce9ce43a7286b69adac9e_MIT18_01SCF10_Ses93c.pdf): Session 93: Indefinite Integrals and Singularities
+- [S094a_infinite-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/9191e0b55ca8bdd01c8977accbb6fb97_MIT18_01SCF10_Ses94a.pdf): Session 94: Infinite Series | [video](https://www.youtube.com/watch?v=MK_0QHbUnIA)
+- [S094b_infinite-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7f634131f74c6895fb9052843fe00f61_MIT18_01SCF10_Ses94b.pdf): Session 94: Infinite Series
+- [S094c_infinite-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8eb6f949cdcfe1a4dca3ceab1a5e93e3_MIT18_01SCF10_Ses94c.pdf): Session 94: Infinite Series
+- [S094d_infinite-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a33e8803b026a27b36c80382da80b2f8_MIT18_01SCF10_Ses94d.pdf): Session 94: Infinite Series
+- [S095a_series-comparison.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/e3ec4c9ca90c0b7a871aea15a88aee72_MIT18_01SCF10_Ses95a.pdf): Session 95: Series Comparison | [video](https://www.youtube.com/watch?v=MK_0QHbUnIA)
+- [S095b_series-comparison.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/dd2325e1d0a486ca7e65b7e13c674595_MIT18_01SCF10_Ses95b.pdf): Session 95: Series Comparison
+- [S095c_series-comparison.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/a960e6b8441b5e3ec8acc385397c2fd6_MIT18_01SCF10_Ses95c.pdf): Session 95: Series Comparison
+- [S096a_stacking-blocks.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/aea2c390fd7bc5a7725ab5025f2779e8_MIT18_01SCF10_Ses96a.pdf): Session 96: Stacking Blocks | videos: [1](https://www.youtube.com/watch?v=MK_0QHbUnIA), [2](https://www.youtube.com/watch?v=wOHrNt9ScYs)
+- [S096b_stacking-blocks.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/2f7f68a91f8718c6c213641b6cae94b3_MIT18_01SCF10_Ses96b.pdf): Session 96: Stacking Blocks
+- [S097a_power-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/d6accb47e5fd104d2d512b08a8f60b6e_MIT18_01SCF10_Ses97a.pdf): Session 97: Power Series | [video](https://www.youtube.com/watch?v=wOHrNt9ScYs)
+- [S097b_power-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/62c02f6a6b27c4b59766647cb8f423ca_MIT18_01SCF10_Ses97b.pdf): Session 97: Power Series
+- [S098a_taylors-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/1f7a71d62dea7f3b637daedb410854a0_MIT18_01SCF10_Ses98a.pdf): Session 98: Taylor's Series | [video](https://www.youtube.com/watch?v=wOHrNt9ScYs)
+- [S098b_taylors-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/25541a5e3579d1d5c52ad8ccd6b152ec_MIT18_01SCF10_Ses98b.pdf): Session 98: Taylor's Series
+- [S099a_taylors-series-continued.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/2fb58393243807032b7905cbd6e8ce42_MIT18_01SCF10_Ses99a.pdf): Session 99: Taylor's Series, Continued | [video](https://www.youtube.com/watch?v=--lPz7VFnKI)
+- [S099b_taylors-series-continued.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0d2a3329ac099f334a1d44c56fcbbf62_MIT18_01SCF10_Ses99b.pdf): Session 99: Taylor's Series, Continued
+- [S099c_taylors-series-continued.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/242ad6a22b86b20799afc7f207cd4271_MIT18_01SCF10_Ses99c.pdf): Session 99: Taylor's Series, Continued
+- [S100a_operations-on-power-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/da3fe4bceb5535ea0a47b6ed2427c388_MIT18_01SCF10_Ses100a.pdf): Session 100: Operations on Power Series | [video](https://www.youtube.com/watch?v=--lPz7VFnKI)
+- [S100b_operations-on-power-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/94c689d7f7dc061c175e5781df84a26b_MIT18_01SCF10_Ses100b.pdf): Session 100: Operations on Power Series
+- [S100c_operations-on-power-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/91ad40497f984b811ea463edd4d5e755_MIT18_01SCF10_Ses100c.pdf): Session 100: Operations on Power Series
+- [S100d_operations-on-power-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/33f76c6f2abf4190beb0a0cf29065926_MIT18_01SCF10_Ses100d.pdf): Session 100: Operations on Power Series
+- [S100e_operations-on-power-series.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/4f477c5893e496cd5bf18e777e95414c_MIT18_01SCF10_Ses100e.pdf): Session 100: Operations on Power Series
+- [S101a_conclusion.pdf](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/b36b8b8d0d0011be962513baabe7c760_MIT18_01SCF10_Ses101a.pdf): Session 101: Conclusion | [video](https://www.youtube.com/watch?v=--lPz7VFnKI)
 
 ---
 Source: MIT OpenCourseWare, CC BY-NC-SA 4.0. Files taken from the official OCW full-course download.

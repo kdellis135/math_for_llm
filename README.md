@@ -4,6 +4,9 @@ This folder holds the official lecture notes and slides for the 8 MIT OpenCourse
 [Free resources page](https://kdellis135.github.io/advanced_math/reference/resources/#mit-opencourseware),
 plus 3 MIT courses on **machine learning, deep learning and LLMs** that come after the math (folders `09`–`11`),
 in the order you should learn them. The end goal is to fully understand how ML, deep learning and LLMs work.
+
+> **On GitHub:** the PDFs themselves are not stored in this repo. Every file link in the course READMEs and in
+> [PROGRESS.md](PROGRESS.md) points to the original online copy on MIT OpenCourseWare or the course's own site.
 Each course folder has a `README.md` with:
 
 - links to the course's YouTube video series
