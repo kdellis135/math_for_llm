@@ -1,7 +1,7 @@
 # Math for LLMs: MIT OpenCourseWare study kit
 
 This folder holds the official lecture notes and slides for the 8 MIT OpenCourseWare math courses listed on the
-[Free resources page](https://kdellis135.github.io/advanced_math/reference/resources/#mit-opencourseware),
+[Free resources page](https://kdellis135.github.io/llm_deep_dive/math-in-depth/reference/resources/#mit-opencourseware),
 plus 3 MIT courses on **machine learning, deep learning and LLMs** that come after the math (folders `09`–`11`),
 in the order you should learn them. The end goal is to fully understand how ML, deep learning and LLMs work.
 
